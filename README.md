@@ -6,11 +6,25 @@
 
 ## 快速开始
 
-1. 将 `G8160GC_manual.exe` 放入手册数据目录（与 `car_info.ci` 同级）
-2. 双击 `G8160GC_manual.exe`
-3. 浏览器自动打开 `http://localhost:8080`
+```bash
+# 1. 克隆仓库
+git clone https://github.com/lvgzhy-PhtonRing/G8160GC_Go.git
+cd G8160GC_Go
 
-**无需安装任何运行时或依赖。**
+# 2. 双击运行
+G8160GC_manual.exe
+```
+
+浏览器自动打开 `http://localhost:8080`，**无需安装任何运行时或依赖。**
+
+如需重新编译：
+
+```bash
+cd server
+go build -o ../G8160GC_manual.exe .
+```
+
+要求 Go ≥ 1.21。
 
 ## 功能
 
@@ -22,35 +36,36 @@
 | 自动打开浏览器 | 启动后自动打开默认浏览器 |
 | 请求日志 | 终端实时显示非 200 请求 |
 
-## 手动编译
-
-```bash
-cd server
-go build -o ../G8160GC_manual.exe .
-```
-
-要求 Go ≥ 1.21。
-
 ## 项目结构
 
 ```
-G8160GC/
-├── index.html               # 新的入口页面（UTF-8, flexbox, iframe）
+G8160GC_Go/
+├── index.html               # 新的入口页面（UTF-8, flexbox, iframe 布局）
 ├── server/
-│   ├── main.go              # Go HTTP 服务器源码
+│   ├── main.go              # Go HTTP 服务器源码（零依赖）
 │   └── go.mod               # Go 模块定义
-├── G8160GC_manual.exe       # 编译后的可执行文件
+├── G8160GC_manual.exe       # 编译后的可执行文件（8.4 MB）
+├── contents/                # 斯巴鲁原始手册数据
+│   ├── head.html            # 顶部导航栏
+│   ├── body.html            # 主体框架
+│   ├── tree0~tree9.html     # 11 个系统分类目录树
+│   ├── vc.html              # 可视化汽车图解
+│   ├── dtc.html             # DTC 故障码查询
+│   ├── sakuin_*.html        # 关键词索引
+│   ├── wiring_*.html        # 线束图索引
+│   ├── *.css / *.js         # 原始样式和脚本
+│   ├── img/ / image/        # UI 图标（64 个 GIF）
+│   └── data/                # 内容数据
+│       ├── {Sxxx}/           # 86 个章节子目录（7,126 个 HTML）
+│       ├── pdf/              # 1,206 个 PDF 维修文档
+│       └── grph_ent/         # 6,359 个 PNG 技术图解
+├── car_info.ci              # 车辆信息（车型/年份/地区）
+├── localorcd.js             # CD-ROM 检测脚本
 ├── PROJECT_SUMMARY.md       # 详细技术文档
 ├── README.md                # 本文件
-├── LICENSE                  # MIT 许可证（仅限本 repo 中的代码）
+├── LICENSE                  # MIT 许可证
 └── .gitignore
 ```
-
-## 手册数据
-
-本仓库**不包含**斯巴鲁维修手册的内容数据。原手册数据（`contents/`、`car_info.ci` 等）需从原始 CD-ROM 获取。
-
-将数据目录与 `G8160GC_manual.exe` 放在同一目录下即可运行。
 
 ## 技术栈
 
@@ -60,11 +75,18 @@ G8160GC/
 
 ## 许可证
 
-本仓库中的代码（`server/`、`index.html`）使用 [MIT License](LICENSE)。
+本仓库中的原创代码（`server/`、`index.html`）使用 [MIT License](LICENSE)。
 
-斯巴鲁维修手册的内容数据（HTML、PDF、PNG）版权归 **SUBARU Corporation** 所有。本仓库不包含、不分发这些内容。
+## 版权声明
+
+> **斯巴鲁（SUBARU）维修手册的内容数据（`contents/` 目录下的所有 HTML、PDF、PNG、GIF 及 `car_info.ci` 等文件）版权归 SUBARU Corporation 所有。**
+>
+> 本仓库上传上述内容**仅为方便斯巴鲁老车主查阅和修理自己的汽车**，无任何商业目的。
+>
+> 如果存在侵权行为，请联系博主下架。
+> 邮箱：lvgzhy@gmail.com
 
 ## 已知限制
 
-- 仅 Windows/amd64 编译（可交叉编译至 macOS/Linux）
+- 仅提供 Windows/amd64 编译版本（可交叉编译至 macOS/Linux）
 - `contents/data/top0/transparent.gif` 原 CD 中缺失，不影响功能
