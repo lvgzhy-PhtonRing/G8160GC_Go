@@ -1,0 +1,158 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(5AT) &gt; 无诊断故障码 (DTC) 的诊断程序 &gt; 检查蜂鸣器</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(5AT) &gt; 无诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S011841m09"></a>检查蜂鸣器</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">诊断：</span></p>
+<p class="si-ptext-para">蜂鸣器输出信号电路开路或短路。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">蜂鸣器持续鸣响。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06341c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06341c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011841m09t01"></a><span class="testnum">1.</span>检查车身集成单元。</p>
+<p class="testblock-ptext">检查车身集成单元的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 CAN 通讯的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011841m09t02');" title="自动变速箱 (诊断)(5AT) > 无诊断故障码 (DTC) 的诊断程序 > 检查蜂鸣器"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011841m09t02"></a><span class="testnum">2.</span>检查 TCM。</p>
+<p class="testblock-ptext">检查 TCM 的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 CAN 通讯的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011841m09t03');" title="自动变速箱 (诊断)(5AT) > 无诊断故障码 (DTC) 的诊断程序 > 检查蜂鸣器"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011841m09t03"></a><span class="testnum">3.</span>检查蜂鸣器停止。</p>
+<p class="testblock-ptext">断开接头 (B54)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">蜂鸣器是否停止？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换 TCM。<a href="Javascript:go('S552225');" title="自动变速箱(5AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011841m09t04');" title="自动变速箱 (诊断)(5AT) > 无诊断故障码 (DTC) 的诊断程序 > 检查蜂鸣器"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011841m09t04"></a><span class="testnum">4.</span>检查车身集成单元。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将斯巴鲁选择监视器连接到数据接口上。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>运行斯巴鲁选择监视器。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>使用斯巴鲁选择监视器读取&ldquo;SPORT Shift (buzzer)&rdquo;(SPORT 档 (蜂鸣器)) 数据。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示&ldquo;ON&rdquo;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换车身集成单元。<a href="Javascript:go('S909913');" title="安全和锁 > 车身集成单元"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011841m09t05');" title="自动变速箱 (诊断)(5AT) > 无诊断故障码 (DTC) 的诊断程序 > 检查蜂鸣器"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011841m09t05"></a><span class="testnum">5.</span>检查组合仪表。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">蜂鸣器是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">请参阅&ldquo;用现象诊断&rdquo;。<a href="Javascript:go('S011619');" title="自动变速箱 (诊断)(5AT) > 用现象诊断"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换组合仪表总成。<a href="Javascript:go('S907488');" title="仪表/驾驶员信息 > 组合仪表"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

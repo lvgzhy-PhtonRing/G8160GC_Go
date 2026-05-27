@@ -1,0 +1,152 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC C0044 TCM 通讯电路</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S005521r03"></a>DTC C0044 TCM 通讯电路</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">TCM 无 CAN 信号输出。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>ABS 无法工作。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>VDC 无法工作。</p>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r03t01"></a><span class="testnum">1.</span>检查 LAN 系统。</p>
+<p class="testblock-ptext">执行 LAN 系统诊断。<a href="Javascript:go('S010508a16');" title="LAN 系统 (诊断) > 读取诊断故障码 (DTC) > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">LAN 系统中是否存在故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 LAN 系统的 DTC 进行诊断。<a href="Javascript:go('S010525');" title="LAN 系统 (诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r03t02');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0044 TCM 通讯电路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r03t02"></a><span class="testnum">2.</span>检查接头是否接触不良。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">TCM 接头是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理接头。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r03t03');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0044 TCM 通讯电路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r03t03"></a><span class="testnum">3.</span>检查 TCM。</p>
+<p class="testblock-ptext">请参阅各变速箱 (诊断) 的基本诊断步骤。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">TCM 是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r03t04');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0044 TCM 通讯电路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。<a href="Javascript:go('S502225');" title="自动变速箱(4AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S552225');" title="自动变速箱(5AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r03t04"></a><span class="testnum">4.</span>检查 VDCCM&amp;H/U。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接所有接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>清除内存。<a href="Javascript:go('S005513');" title="车辆动态控制 (VDC)(诊断) > 清除存储器内容模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>执行检测模式。<a href="Javascript:go('S005510');" title="车辆动态控制 (VDC)(诊断) > 检查模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>读取 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示相同的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">只更换 VDCCM。<a href="Javascript:go('S402744a20');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 更换"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r03t05');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0044 TCM 通讯电路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r03t05"></a><span class="testnum">5.</span>检查其他 DTC 的检测状况。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示任何其他 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。<a href="Javascript:go('S005525');" title="车辆动态控制 (VDC)(诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">由暂时的噪音干扰引起。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

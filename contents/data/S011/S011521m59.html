@@ -1,0 +1,285 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(5AT) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(5AT) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S011521m59"></a>DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">前进档制动电磁阀的输出信号与油压不匹配。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">锁定在 2、3 或 4 档。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06320c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06320c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t01"></a><span class="testnum">1.</span>检查 TCM 和变速箱之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从 TCM 和变速箱上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量 TCM 接头和变速箱接头之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 22 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 23 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B55) 19 号 &mdash; (B11) 13 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B55) 21 号 &mdash; (B11) 9 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S011521m59t02');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 TCM 和变速箱接头之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t02"></a><span class="testnum">2.</span>检查 TCM 和底盘接地之间的线束接头。</p>
+<p class="testblock-ptext">检查 TCM 接头和底盘接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B55) 21 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S011521m59t03');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 TCM 和变速箱接头之间短路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t03"></a><span class="testnum">3.</span>检查 TCM 的输入信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接所有接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>使用斯巴鲁选择监视器读取&ldquo;Fwd/B hydraulic pressure SW&rdquo; (Fwd/B 油压开关) 的数据。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示&ldquo;OFF&rdquo;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S011521m59t05');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011521m59t07');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t05"></a><span class="testnum">4.</span>检查 TCM 的输入信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>启动发动机。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>在手动模式以 2 档驾驶汽车，车速为 15 km/h (9 MPH)，并用斯巴鲁选择监视器检查当前排档位置。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>使用斯巴鲁选择监视器读取&ldquo;Fwd/B hydraulic pressure SW&rdquo; (Fwd/B 油压开关) 的数据。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示&ldquo;ON&rdquo;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查电磁阀输出和机油压力开关输入线束的接触不良，并修理故障部位。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011521m59t06');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0771 换档电磁阀&ldquo;E&rdquo;运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t06"></a><span class="testnum">5.</span>检查变速箱和控制阀体之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从变速箱断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>从支架上拆下变速箱接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>举升汽车。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>排空 ATF。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">请在 ATF 冷却后排空。</p>
+</div>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">6) </span>拆下油底壳。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">7) </span>断开控制阀体接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">8) </span>测量控制阀体接头和变速箱接头之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 9 号 &mdash; (T10) 10 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 13 号 &mdash; (T11) 7 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换控制阀体。<a href="Javascript:go('S552564');" title="自动变速箱(5AT) > 控制阀体"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换变速箱线束总成。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521m59t07"></a><span class="testnum">6.</span>检查变速箱和控制阀体之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从变速箱断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>从支架上拆下变速箱接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>举升汽车。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>排空 ATF。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">请在 ATF 冷却后排空。</p>
+</div>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">6) </span>拆下油底壳。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">7) </span>断开控制阀体接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">8) </span>测量控制阀体接头和变速箱接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T10) 10 号 &mdash; 变速箱接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换控制阀体。<a href="Javascript:go('S552564');" title="自动变速箱(5AT) > 控制阀体"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换变速箱线束总成。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

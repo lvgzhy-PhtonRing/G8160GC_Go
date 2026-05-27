@@ -1,0 +1,275 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC C0045 VDC 控制模块规格不正确</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S005521r07"></a>DTC C0045 VDC 控制模块规格不正确</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">不同控制模块规格</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>ABS 无法工作。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>VDC 无法工作。</p>
+</div>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">如果为 VDCCM 选择的参数不正确，DTC 可能会被存储。</p>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t01"></a><span class="testnum">1.</span>检查 VDCCM 更换历史。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否有 VDCCM 自身更换历史？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t02');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r07t03');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t02"></a><span class="testnum">2.</span>检查 VDCCM 标识符。</p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num"></span>检查贴在 VDCCM 边上的密封标识符。</p>
+<div class="list2">
+<p class="list2-ptext"><span class="list2-num"></span>Z3：柴油发动机车型</p>
+<p class="list2-ptext"><span class="list2-num"></span>Z4：汽油发动机 AT 车型<sup>*1</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z5：汽油发动机 MT 车型<sup>*1</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z6：汽油发动机 AT 车型<sup>*2</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z7：汽油发动机 MT 车型<sup>*2</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>*1: EC、EL、EK、ER 和 E2 车型除外</p>
+<p class="list2-ptext"><span class="list2-num"></span>*2: EC、EL、EK、ER 和 E2 车型</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">标识符是否正确？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t04');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">只更换 VDCCM。<a href="Javascript:go('S402744a20');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 更换"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t03"></a><span class="testnum">3.</span>检查 VDCCM&amp;H/U 标识符。</p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num"></span>检查印在 H/U 上部的标识符。</p>
+<div class="list2">
+<p class="list2-ptext"><span class="list2-num"></span>Z3：柴油发动机车型</p>
+<p class="list2-ptext"><span class="list2-num"></span>Z4：汽油发动机 AT 车型<sup>*1</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z5：汽油发动机 MT 车型<sup>*1</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z6：汽油发动机 AT 车型<sup>*2</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>Z7：汽油发动机 MT 车型<sup>*2</sup></p>
+<p class="list2-ptext"><span class="list2-num"></span>*1: EC、EL、EK、ER 和 E2 车型除外</p>
+<p class="list2-ptext"><span class="list2-num"></span>*2: EC、EL、EK、ER 和 E2 车型</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">标识符是否正确？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t04');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 VDCCM&amp;H/U。<a href="Javascript:go('S402744');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t04"></a><span class="testnum">4.</span>检查 VDCCM 的参数选择。</p>
+<p class="testblock-ptext"><a href="Javascript:go('S005503a1607');" title="车辆动态控制 (VDC)(诊断) > 斯巴鲁选择监视器 > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">VDCCM 内注册的参数是否与相关的车辆相匹配？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t05');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">选择和注册正确的参数。<a href="Javascript:go('S005503a1606');" title="车辆动态控制 (VDC)(诊断) > 斯巴鲁选择监视器 > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t05"></a><span class="testnum">5.</span>检查 TCM 规格。</p>
+<p class="testblock-ptext">检查 TCM 规格。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">TCM 规格是否与车辆规格一致？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t06');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。<a href="Javascript:go('S502225');" title="自动变速箱(4AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S552225');" title="自动变速箱(5AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t06"></a><span class="testnum">6.</span>检查 AT 系统。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>启动发动机。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>检查 AT 系统中的 DTC。<a href="Javascript:go('S004508');" title="自动变速箱 (诊断)(4AT) > 读取诊断故障码 (DTC)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S011508');" title="自动变速箱 (诊断)(5AT) > 读取诊断故障码 (DTC)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 AT 系统的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理 AT 系统。<a href="Javascript:go('S004525');" title="自动变速箱 (诊断)(4AT) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S011525');" title="自动变速箱 (诊断)(5AT) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r07t07');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t07"></a><span class="testnum">7.</span>检查 ECM 规格。</p>
+<p class="testblock-ptext">检查 ECM 规格。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">ECM 规格是否与车辆规格一致？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521r07t08');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 ECM。<a href="Javascript:go('S165049');" title="燃油喷射 (燃油系统)(H4DO) > 发动机控制模块 (ECM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S145049');" title="燃油喷射 (燃油系统)(H4DOTC) > 发动机控制模块 (ECM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S1d5049');" title="燃油喷射 (燃油系统)(H4DOTC DIESEL) > 发动机控制模块 (ECM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t08"></a><span class="testnum">8.</span>检查 VDCCM&amp;H/U。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接所有接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>清除内存。<a href="Javascript:go('S005513');" title="车辆动态控制 (VDC)(诊断) > 清除存储器内容模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>执行检测模式。<a href="Javascript:go('S005510');" title="车辆动态控制 (VDC)(诊断) > 检查模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>读取 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示相同的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">只更换 VDCCM。<a href="Javascript:go('S402744a20');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 更换"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521r07t09');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0045 VDC 控制模块规格不正确"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521r07t09"></a><span class="testnum">9.</span>检查其他 DTC 的检测状况。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示任何其他 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。<a href="Javascript:go('S005525');" title="车辆动态控制 (VDC)(诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">由暂时的噪音干扰引起。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

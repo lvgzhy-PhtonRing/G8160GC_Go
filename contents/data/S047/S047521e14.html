@@ -1,0 +1,179 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2200 转向锁 ECM 不响应</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521e14"></a>DTC B2200 转向锁 ECM 不响应</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">转向锁 CM 的通信信号暂停 10 秒钟或更长时间。(由核对 CM 输出)</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">转向锁不能解除。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01276c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01276c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e14t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<p class="testblock-ptext">利用斯巴鲁选择监视器读取所有 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否有 B2200 以外的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC，执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521e14t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2200 转向锁 ECM 不响应"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e14t02"></a><span class="testnum">2.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开转向锁 CM 接头与核对 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认转向锁 CM 接头与核对 CM 接头之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B421) 10 号 &mdash; (B424) 5 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e14t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2200 转向锁 ECM 不响应"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e14t03"></a><span class="testnum">3.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表确认转向锁 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 1 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e14t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2200 转向锁 ECM 不响应"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e14t04"></a><span class="testnum">4.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表测量转向锁 CM 接头与底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 7 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否为 11 &mdash; 14 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e14t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2200 转向锁 ECM 不响应"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换保险丝，或修理，更换发生开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e14t05"></a><span class="testnum">5.</span>检查转向锁 CM。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>更换转向锁 CM。<a href="Javascript:go('S909730a18');" title="安全和锁 > 转向锁 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>注册转向锁 CM。(请参阅&ldquo;斯巴鲁选择监视器的计算机应用程序帮助&rdquo;。)</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>执行内存清除。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>读取 DTC 代码。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换核对 CM。<a href="Javascript:go('S909727a18');" title="安全和锁 > 核对 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">系统正常。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

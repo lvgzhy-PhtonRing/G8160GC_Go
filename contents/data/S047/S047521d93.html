@@ -1,0 +1,202 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2113 可驱动信号异常</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521d93"></a>DTC B2113 可驱动信号异常</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">电源 CM 与 ECM 之间的模拟数据与串行数据不匹配。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">更换电源 CM 时，连接电池接地端子，则将变为点火 ON。另外，如果拆下蓄电池，则将恢复为蓄电池切断状态。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">不能启动发动机或者发动机在起动后停止。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>汽油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01382c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01382c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>柴油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01402c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01402c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d93t01"></a><span class="testnum">1.</span>检查接头。</p>
+<p class="testblock-ptext">检查系统接头连接的异常状态以及端子的状态(翘曲，松动等)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">接头是否处于异常状态？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d93t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2113 可驱动信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理接头，或更换线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d93t02"></a><span class="testnum">2.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认电源 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 6 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 40 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d93t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2113 可驱动信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d93t03"></a><span class="testnum">3.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>从 ECM 上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认电源 CM 接头与 ECM 接头之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-bold">涡轮增压车型</p>
+<p class="spectext2-normal">(B420) 2 号 &mdash; (B136) 22 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">非涡轮增压车型</p>
+<p class="spectext2-normal">(B420) 2 号 &mdash; (B135) 15 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">柴油发动机车型</p>
+<p class="spectext2-normal">(B420) 2 号 &mdash; (B135) 86 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d93t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2113 可驱动信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d93t04"></a><span class="testnum">4.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表确认电源 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 2 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理或更换线束短路。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521d93t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2113 可驱动信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d93t05"></a><span class="testnum">5.</span>检查当前数据。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>利用斯巴鲁选择监视器显示电源 CM 的当前数据&ldquo;Engine Speed&rdquo;(发动机转速)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>在发动机停止或怠速的状态下，读取数据内容。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">数据是否相应进行&ldquo;Stopped&rdquo;(停止) &rarr;&ldquo;Rotating&rdquo;(旋转) 变化？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">系统正常。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">执行 ECM 检查。<a href="Javascript:go('S048501');" title="发动机 (诊断)(H4DOTC) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S0d8501');" title="发动机 (诊断)(H4DOTC DIESEL) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

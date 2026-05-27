@@ -1,0 +1,178 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2004 SSP 系统通讯总线蓄电池短路</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521r91"></a>DTC B2004 SSP 系统通讯总线蓄电池短路</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">电源 CM，网关 CM 以及核对 CM 之间的通信电路短接到电源电路上。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">无钥匙访问系统功能不起动。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01044c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01044c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521r91t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>利用斯巴鲁选择监视器读取网关 CM DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">B2004 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521r91t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2004 SSP 系统通讯总线蓄电池短路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521r91t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2004 SSP 系统通讯总线蓄电池短路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521r91t02"></a><span class="testnum">2.</span>检查电源 CM。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开核对 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表测量电源 CM 与底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 7 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否小于等于 1 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换电源 CM。 <a href="Javascript:go('S909726a18');" title="安全和锁 > 电源 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换发生开路或短路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521r91t03"></a><span class="testnum">3.</span>检查 DTC。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开核对 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>利用斯巴鲁选择监视器读取网关 CM DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">B2004 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">替换网关 CM。 <a href="Javascript:go('S909728a18');" title="安全和锁 > 网关 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521r91t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2004 SSP 系统通讯总线蓄电池短路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521r91t04"></a><span class="testnum">4.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表测量核对 CM 接头与底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B421) 28 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否小于等于 1 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521r91t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2004 SSP 系统通讯总线蓄电池短路"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束短路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521r91t05"></a><span class="testnum">5.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表确认核对 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B421) 17 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换核对 CM。 <a href="Javascript:go('S909727a18');" title="安全和锁 > 核对 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521e10"></a>DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">转向锁电机驱动电路异常</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>转向锁不能解除。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>发动机不能起动。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01310c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01310c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e10t01"></a><span class="testnum">1.</span>检查转向锁 CM。</p>
+<p class="testblock-ptext">将点火从 OFF 置为 ON 时，用万用表测量转向锁 CM 端子的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 3 号 (+) &mdash; 1 号 (&minus;)：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否变为小于 1 V &rarr; 10 &mdash; 12 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e10t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521e10t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e10t02"></a><span class="testnum">2.</span>检查线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头与转向锁 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表测量电源 CM 与转向锁 CM 之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 3 号 &mdash; (B420) 32 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 10 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e10t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e10t03"></a><span class="testnum">3.</span>检查线束。</p>
+<p class="testblock-ptext">用万用表测量转向锁 CM 和底盘接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 3 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 10 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e10t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2204 转向锁电源电路异常 (电源 ECM 侧异常)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e10t04"></a><span class="testnum">4.</span>检查 DTC。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>利用斯巴鲁选择监视器执行电源 CM 的内存清除。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>读取电源 CM 的 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否输出 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换转向锁 CM。<a href="Javascript:go('S909730a18');" title="安全和锁 > 转向锁 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">系统正常。可能是发生暂时性的接触不良。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

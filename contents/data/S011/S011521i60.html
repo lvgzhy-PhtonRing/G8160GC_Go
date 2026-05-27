@@ -1,0 +1,123 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(5AT) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P0741 变矩器离合器电路运行或卡死</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(5AT) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S011521i60"></a>DTC P0741 变矩器离合器电路运行或卡死</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>锁止离合器故障</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>液力变矩器总成故障</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>控制阀故障</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>涡轮转速传感器 1 或 2 故障</p>
+</div>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">不发生锁止。(发动机预热后)</p>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521i60t01"></a><span class="testnum">1.</span>检查 TCM 的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否能检测到以下的 DTC？P0715, P0720, P0753, P0758, P0763, P0768, P0773, P0751, P0756, P0761, P0766, P0771, P1710, P1718</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据各个 DTC 执行故障诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011521i60t02');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0741 变矩器离合器电路运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521i60t02"></a><span class="testnum">2.</span>行驶以便检查锁止条件</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>在斯巴鲁选择监视器上&ldquo;Accel. Opening Angle&rdquo;(油门开角) 为 10% 或以下且&ldquo;L/U Solenoid Pressure&rdquo;(L/U 电磁线圈压力) 为 500 kPa 或以上的情况下，保持 60 km/h 的恒定车速。<a href="Javascript:go('S011879');" title="自动变速箱 (诊断)(5AT) > 读取当前数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>在检查模式中执行行驶检查。<a href="Javascript:go('S011510');" title="自动变速箱 (诊断)(5AT) > 检查模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>使用斯巴鲁选择监视器，读取&ldquo;Engine Speed&rdquo;(发动机转速) 和&ldquo;Turbine Revolution Speed&rdquo;(涡轮转速) 的数据。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">&ldquo;发动机转速&rdquo;和&ldquo;涡轮转速&rdquo;是否几乎相同？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">暂时性接触不良或电路开路。重新检查并确认线束接头无故障。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011521i60t03');" title="自动变速箱 (诊断)(5AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0741 变矩器离合器电路运行或卡死"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011521i60t03"></a><span class="testnum">3.</span>行驶以便检查锁止条件</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>执行清除存储器内容模式。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>在斯巴鲁选择监视器上&ldquo;Accel. Opening Angle&rdquo;(油门开角) 为 10% 或以下且&ldquo;L/U Solenoid Pressure&rdquo;(L/U 电磁线圈压力) 为 500 kPa 或以上的情况下，保持 60 km/h 恒定车速一分钟或以上。<a href="Javascript:go('S011879');" title="自动变速箱 (诊断)(5AT) > 读取当前数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>在检查模式中执行行驶检查。<a href="Javascript:go('S011510');" title="自动变速箱 (诊断)(5AT) > 检查模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>启动发动机。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">6) </span>读取 DTC。<a href="Javascript:go('S011508');" title="自动变速箱 (诊断)(5AT) > 读取诊断故障码 (DTC)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">AT 油温指示灯是否闪烁，是否显示 DTC P0741？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">如果显示 DTC P0741，更换变速箱总成。<br> 如果显示 DTC P0741 之外的 DTC，执行相应的 DTC 诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">暂时性接触不良或电路开路。重新检查并确认线束接头无故障。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>LAN 系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC U1327 CAN-LS G/W 没有接收数据</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">LAN 系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S010521l01"></a>DTC U1327 CAN-LS G/W 没有接收数据</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">没有接收到来自网关 CM 的数据。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>无钥匙访问系统功能不起动。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>当前数据不能在斯巴鲁选择监视器上随机显示。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>左驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('lan00669c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/lan00669c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>右驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('lan00670c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/lan00670c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<p class="testblock-ptext">使用斯巴鲁选择监视器读取所有 DTC。<a href="Javascript:go('S010503a16');" title="LAN 系统 (诊断) > 斯巴鲁选择监视器 > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否检测到 DTC U1300 和 U1302？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S010521l01t02');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t02"></a><span class="testnum">2.</span>检查车身集成单元。</p>
+<p class="testblock-ptext">使用斯巴鲁选择监视器读取车身集成单元的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">U1327 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S010521l01t03');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S010521l01t06');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t03"></a><span class="testnum">3.</span>检查 DTC。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开连接到低速 CAN 的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>连接断开的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>使用斯巴鲁选择监视器读取车身集成单元的 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">U1327 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S010521l01t04');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S010521l01t06');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t04"></a><span class="testnum">4.</span>检查线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开车身集成单元接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>使用万用表，检查线束是否开路、短路 (电源输出短路、GND 输出短路)。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(i84) 1 号 &mdash; (i10) 27 号 (组合仪表)：<br> (i84) 9 号 &mdash; (i10) 26 号 (组合仪表)：<br> (i84) 1 号 &mdash; (i88) 20 号 (空调)：<br> (i84) 9 号 &mdash; (i88) 19 号 (空调)：<br> (i84) 1 号 &mdash; (i50) 18 号 (导航)：<br> (i84) 9 号 &mdash; (i50) 6 号 (导航)：<br> (i84) 1 号 &mdash; (i85) 12 号：<br> (i84) 9 号 &mdash; (i85) 11 号：<br> (i84) 1 号 &mdash; (B419) 5 号 (网关 CM)：<br> (i84) 9 号 &mdash; (B419) 4 号 (网关 CM)：<br></p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">线束是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S010521l01t05');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t05"></a><span class="testnum">5.</span>检查网关 CM。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>更换工作正常的网关 CM。<a href="Javascript:go('S909728a18');" title="安全和锁 > 网关 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>使用斯巴鲁选择监视器读取车身集成单元的 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">U1327 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换车身集成单元。<a href="Javascript:go('S909913a18');" title="安全和锁 > 车身集成单元 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S010521l01t06');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t06"></a><span class="testnum">6.</span>检查线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>晃动各部件的线束。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>使用斯巴鲁选择监视器读取车身集成单元的 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">U1327 是否为当前故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理或更换线束的接触不良部分。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S010521l01t07');" title="LAN 系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC U1327 CAN-LS G/W 没有接收数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S010521l01t07"></a><span class="testnum">7.</span>检查接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开连接到低速 CAN 电路的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>检查各接头端子。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">接头是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理或更换接头。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">出现暂时性接触不良。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

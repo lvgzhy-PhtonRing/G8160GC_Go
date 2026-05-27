@@ -1,0 +1,419 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>发动机 (诊断)(H4DOTC DIESEL) &gt; 通用扫描工具 &gt; 操作</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">发动机 (诊断)(H4DOTC DIESEL) &gt; 通用扫描工具</p>
+<p class="title-si"><a name="S0d8391a16"></a>操作</p>
+<div class="si-body">
+<p class="title-ssi"><a name="S0d8391a1601"></a>
+<span class="ssi-num">1. </span>如何使用通用扫描工具</p>
+<div class="step1">
+<p class="step1-ptext"><span class="step1-num">1. </span>准备一个符合 SAE J1978 的扫描工具 (通用扫描工具)。</p>
+</div>
+<div class="step1">
+<p class="step1-ptext"><span class="step1-num">2. </span>把通用扫描工具连接至位于仪表板 (位于驾驶员侧) 下部的数据接口上。</p>
+<div class="graphic-block">
+<p class="graphic"><img src="../grph_ent/en-06148.png">
+</p></div>
+</div>
+<div class="step1">
+<p class="step1-ptext"><span class="step1-num">3. </span>使用通用扫描工具，调用各数据。通用扫描工具功能包括：</p>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(1) </span>模式 $01：当前动力传动系统的诊断数据</p>
+</div>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(2) </span>模式 $02：动力传动系统停帧数据</p>
+</div>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(3) </span>模式 $03：动力传动系统排放相关的 DTC</p>
+</div>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(4) </span>模式 $04：清除/重置与排放相关的诊断信息</p>
+</div>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(5) </span>模式 $07：请求受连续监测的系统的车载监测结果</p>
+</div>
+<div class="step2">
+<p class="step2-ptext"><span class="step2-num">(6) </span>模式 $09：请求车辆信息</p>
+</div>
+</div>
+<div class="step1">
+<p class="step1-ptext"><span class="step1-num">4. </span>按照维修程序读出数据。(有关详细的操作步骤，请参阅通用扫描工具操作手册。)</p>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">有关 DTC 的详细信息，请参阅&ldquo;诊断故障码 (DTC) 清单&rdquo;。<a href="Javascript:go('S0d8525');" title="发动机 (诊断)(H4DOTC DIESEL) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+<p class="title-ssi"><a name="S0d8391a1602"></a>
+<span class="ssi-num">2. </span>模式 $01 (当前动力传动系统的诊断数据)</p>
+<p class="ssi-ptext">请参阅模拟信号，数字信号输入/输出当前运行状况的数据表示，以及动力传动系统当前运行状况的数据表示。</p>
+<p class="ssi-ptext-para">下表列出所支持的数据和 PID (参数标识) 代码。</p>
+<div class="table">
+<table  cellspacing="2" cellpadding="0" frame="box" rules="all">
+<thead class="thead">
+<tr class="table-row">
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">PID</p></td>
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">数据</p></td>
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">测量单位</p></td></tr></thead>
+<tbody class="tbody">
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$01</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">动力传动系统排放相关 DTC 的编号，故障指示灯状态的编号以及故障诊断支持信息的编号</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">&mdash;</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$04</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机负载的计算值</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$05</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机冷却液温度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0B</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气歧管绝对压力</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0C</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机转速</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">rpm</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0D</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">车速</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">km/h</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0F</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气温度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$10</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气量</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">g/s</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$11</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">节气门阀绝对开启角度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$1C</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">支持 OBD 系统</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">&mdash;</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$1F</p></td>
+<td class="tbody" valign="center">
+<p class="entry-ptext">发动机启动后的时间</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">秒</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$21</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">故障指示灯点亮后的行驶距离</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">km/h</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$23</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">共轨压力</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$30</p></td>
+<td class="tbody">
+<p class="entry-ptext">DTC 清除后预热次数</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">&mdash;</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$31</p></td>
+<td class="tbody">
+<p class="entry-ptext">DTC 清除后的行驶距离</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">km</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$33</p></td>
+<td class="tbody">
+<p class="entry-ptext">大气压力</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$42</p></td>
+<td class="tbody">
+<p class="entry-ptext">ECM 电源电压</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">V</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$46</p></td>
+<td class="tbody">
+<p class="entry-ptext">环境温度</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$49</p></td>
+<td class="tbody">
+<p class="entry-ptext">绝对油门开度角 1</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$4A</p></td>
+<td class="tbody">
+<p class="entry-ptext">绝对油门开度角 2</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$4C</p></td>
+<td class="tbody">
+<p class="entry-ptext">目标节气门开度角</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr></tbody>
+</table>
+</div>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">请参阅通用扫描工具操作手册来读取当前动力传动系统的诊断数据 (模式 $01)。</p>
+</div>
+<p class="title-ssi"><a name="S0d8391a1603"></a>
+<span class="ssi-num">3. </span>模式 $02 (动力传动系统停帧数据)</p>
+<p class="ssi-ptext">请参阅表示车载故障诊断系统检测到故障时运行状况的数据。</p>
+<p class="ssi-ptext-para">下表列出所支持的数据和 PID (参数标识) 代码。</p>
+<div class="table">
+<table  cellspacing="2" cellpadding="0" frame="box" rules="all">
+<thead class="thead">
+<tr class="table-row">
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">PID</p></td>
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">数据</p></td>
+<td class="thead" align="center" valign="center">
+<p class="entry-ptext">测量单位</p></td></tr></thead>
+<tbody class="tbody">
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$02</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">CARB 需要存储 DTC 导致的停帧数据</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">&mdash;</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$04</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机负载的计算值</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$05</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机冷却液温度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0B</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气歧管绝对压力</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0C</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">发动机转速</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">rpm</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0D</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">车速</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">km/h</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$0F</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气温度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$10</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">进气量</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">g/s</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$11</p></td>
+<td class="tbody" align="left" valign="center">
+<p class="entry-ptext">节气门阀绝对开启角度</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$1F</p></td>
+<td class="tbody" valign="center">
+<p class="entry-ptext">发动机启动后的时间</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">秒</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$23</p></td>
+<td class="tbody" align="left">
+<p class="entry-ptext">共轨压力</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$33</p></td>
+<td class="tbody">
+<p class="entry-ptext">大气压力</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">kPa</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$3C</p></td>
+<td class="tbody" valign="center">
+<p class="entry-ptext">催化剂温度 第 1 排传感器 1</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">$3E</p></td>
+<td class="tbody" valign="center">
+<p class="entry-ptext">催化剂温度 第 1 排传感器 2</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$42</p></td>
+<td class="tbody">
+<p class="entry-ptext">ECM 电源电压</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">V</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$46</p></td>
+<td class="tbody">
+<p class="entry-ptext">环境温度</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext"><span class='symbol'>&#x00B0;</span>C</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$49</p></td>
+<td class="tbody">
+<p class="entry-ptext">绝对油门开度角 1</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$4A</p></td>
+<td class="tbody">
+<p class="entry-ptext">绝对油门开度角 2</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$4C</p></td>
+<td class="tbody">
+<p class="entry-ptext">目标节气门开度角</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$5A</p></td>
+<td class="tbody">
+<p class="entry-ptext">相对油门开度角</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$65</p></td>
+<td class="tbody">
+<p class="entry-ptext">空档状态</p></td>
+<td class="tbody" align="center" valign="center">
+<p class="entry-ptext">&mdash;</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$69</p></td>
+<td class="tbody">
+<p class="entry-ptext">实际的 EGR 开度角 1</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr>
+<tr class="table-row">
+<td class="tbody" align="center">
+<p class="entry-ptext">$71</p></td>
+<td class="tbody">
+<p class="entry-ptext">实际涡轮增压叶片开度角 1</p></td>
+<td class="tbody" align="center">
+<p class="entry-ptext">%</p></td></tr></tbody>
+</table>
+</div>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">请参阅通用扫描工具使用手册来读取停帧数据 (模式 $02)。</p>
+</div>
+<p class="title-ssi"><a name="S0d8391a1604"></a>
+<span class="ssi-num">4. </span>模式 $03 (排放相关的动力传动系统 DTC)</p>
+<p class="ssi-ptext">请参阅&ldquo;诊断故障码 (DTC) 清单&rdquo;，以获取动力传动系统排放相关 DTC 的数据表示的信息。 <a href="Javascript:go('S0d8525');" title="发动机 (诊断)(H4DOTC DIESEL) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+<p class="title-ssi"><a name="S0d8391a1605"></a>
+<span class="ssi-num">5. </span>模式 $04 (清除/重置排放相关的诊断信息)</p>
+<p class="ssi-ptext">请参阅用于清除或重置排放相关模式的诊断信息。</p>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">请参阅通用扫描工具指导手册来清除排放相关的诊断信息 (模式 $04)。</p>
+</div>
+<p class="title-ssi"><a name="S0d8391a1607"></a>
+<span class="ssi-num">6. </span>模式 $07</p>
+<p class="ssi-ptext">首先请参阅排放系统故障排除结果的 DTC 数据 (待处理数据)。</p>
+<p class="title-ssi"><a name="S0d8391a1608"></a>
+<span class="ssi-num">7. </span>模式 $09</p>
+<p class="ssi-ptext">请参阅车辆规格数据 (V.I.N.，校准 ID 等)。</p>
+</div>
+</body>
+</html>

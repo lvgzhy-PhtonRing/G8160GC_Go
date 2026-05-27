@@ -1,0 +1,357 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(4AT) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P0743 变矩器离合器电路电气</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(4AT) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S004521i61"></a>DTC P0743 变矩器离合器电路电气</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">锁止工作电磁阀输出信号电路开路或短路。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">不发生锁止。(发动机预热后)</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-04819c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-04819c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 P0743 以外的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i61t02');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t02"></a><span class="testnum">2.</span>检查 TCM 和变速箱之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从 TCM 和变速箱上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量 TCM 接头和变速箱接头之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B55) 6 号 &mdash; (B11) 12 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t03');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 TCM 和变速箱接头之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t03"></a><span class="testnum">3.</span>检查 TCM 和变速箱之间的线束接头。</p>
+<p class="testblock-ptext">测量 TCM 接头与底盘接地之间线束的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B55) 6 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t04');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 TCM 和变速箱接头之间短路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t04"></a><span class="testnum">4.</span>检查锁止工作电磁阀。</p>
+<p class="testblock-ptext">测量变速箱接头端子之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 12 号 &mdash; 20 号：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否为 2.0 &mdash; 6.0 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t08');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i61t11');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t08"></a><span class="testnum">5.</span>检查 TCM 的输出信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将接头连至 TCM 和变速箱。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>举升汽车。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>运行斯巴鲁选择监视器。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>启动发动机。</p>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">如果环境温度低于 0<span class='symbol'>&#x00B0;</span>C (32<span class='symbol'>&#x00B0;</span>F)，驾驶汽车，直到 ATF 温度达到工作温度。</p>
+</div>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>把换档杆置于&ldquo;D&rdquo;档，并把车速缓慢加速到 60 km/h (37 MPH)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">6) </span>使用斯巴鲁选择监视器读取&ldquo;Lock Up Duty Ratio&rdquo;(锁闭能率比) 的数据。</p>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">前后车轮之间的速度差会使 ABS 警告灯或 VDC 警告灯点亮，但不表示有故障。如果警告灯点亮，执行完 AT 控制故障诊断后，清除 ABS 或 VDC 内存。<a href="Javascript:go('S005513');" title="车辆动态控制 (VDC)(诊断) > 清除存储器内容模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">测量值是否为 95%？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t09');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i61t10');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t09"></a><span class="testnum">6.</span>检查 TCM 的输出信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将发动机转速返回至怠速。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将换档杆置于&ldquo;N&rdquo;档。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>使用斯巴鲁选择监视器读取&ldquo;Lock Up Duty Ratio&rdquo;(锁闭能率比) 的数据。</p>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">前后车轮之间的速度差会使 ABS 警告灯或 VDC 警告灯点亮，但不表示有故障。如果警告灯点亮，执行完 AT 控制故障诊断后，清除 ABS 或 VDC 内存。<a href="Javascript:go('S005513');" title="车辆动态控制 (VDC)(诊断) > 清除存储器内容模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">测量值是否为 0%？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查 TCM 和变速箱之间的线束或接头，然后修理故障零件。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i61t10');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t10"></a><span class="testnum">7.</span>检查是否接触不良。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">锁止工作电磁阀电路是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理接触不良的部分。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。<a href="Javascript:go('S502225');" title="自动变速箱(4AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t11"></a><span class="testnum">8.</span>检查锁止工作电磁阀电路 (变速箱内部)。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开变速箱接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>排空自动变速箱油。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">请在 ATF 冷却后排空。</p>
+</div>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>拆下油底壳。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>从控制阀体上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>测量锁止工作电磁阀与变速箱接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(AT2) 6 号 &mdash; 变速箱接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否为 2.0 &mdash; 6.0 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t12');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换控制阀体。<a href="Javascript:go('S502564');" title="自动变速箱(4AT) > 控制阀体"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t12"></a><span class="testnum">9.</span>检查锁止工作电磁阀与变速箱之间的线束接头。</p>
+<p class="testblock-ptext">测量锁止工作电磁阀与变速箱接头之间线束的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 12 号 &mdash; (AT2) 6 号：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i61t13');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0743 变矩器离合器电路电气"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理锁止工作电磁阀与变速箱接头之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i61t13"></a><span class="testnum">10.</span>检查锁止工作电磁阀与变速箱之间的线束接头。</p>
+<p class="testblock-ptext">测量变速箱接头与变速箱接地之间线束的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 12 号 &mdash; 变速箱接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查锁止工作电磁阀和变速箱之间的线束或接头，然后修理故障零件。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理锁止工作电磁阀与变速箱接头之间短路的线束。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC C0075 倒档信号</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">车辆动态控制 (VDC)(诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S005521j47"></a>DTC C0075 倒档信号</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">倒档信号异常</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">上坡起动辅助不工作。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>左驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('vdc00685c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/vdc00685c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>右驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('vdc00686c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/vdc00686c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t01"></a><span class="testnum">1.</span>检查 LAN 系统。</p>
+<p class="testblock-ptext">执行 LAN 系统诊断。<a href="Javascript:go('S010508a16');" title="LAN 系统 (诊断) > 读取诊断故障码 (DTC) > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">LAN 系统中是否存在故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 LAN 系统的 DTC 进行诊断。<a href="Javascript:go('S010525');" title="LAN 系统 (诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521j47t02');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0075 倒档信号"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t02"></a><span class="testnum">2.</span>使用斯巴鲁选择监视器检查倒档信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>选择斯巴鲁选择监视器上的&ldquo;Current Data Display &amp; Save&rdquo;(当前数据显示与保存)。<a href="Javascript:go('S005503a1602');" title="车辆动态控制 (VDC)(诊断) > 斯巴鲁选择监视器 > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>读取倒档信号的指示。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">当换档杆换至倒档以外的任何位置时是否显示 OFF，在倒档位置是否显示 ON？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521j47t05');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0075 倒档信号"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521j47t03');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0075 倒档信号"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t03"></a><span class="testnum">3.</span>检查倒车灯照明。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>换档杆置于倒档位置。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">倒车灯是否点亮？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S005521j47t04');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0075 倒档信号"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理倒车灯电路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t04"></a><span class="testnum">4.</span>检查模块体集成单元与倒车灯开关之间的线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开车身集成单元和倒车灯开关的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量车身集成单元接头与倒车灯开关接头之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-bold">汽油发动机非涡轮增压车型，柴油发动机车型</p>
+<p class="spectext2-normal">(B280) 18 号 &mdash; (B24) 1 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">汽油发动机涡轮增压车型</p>
+<p class="spectext2-normal">(B280) 18 号 &mdash; (T13) 2 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换倒车灯开关。<a href="Javascript:go('S503232');" title="手动变速箱和差速器(5MT) > 开关和线束"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S553232');" title="手动变速箱和差速器(6MT) > 开关和线束"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理车身集成单元接头与倒车灯开关接头之间的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t05"></a><span class="testnum">5.</span>检查 VDCCM&amp;H/U。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接所有接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>清除内存。<a href="Javascript:go('S005513');" title="车辆动态控制 (VDC)(诊断) > 清除存储器内容模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>执行检测模式。<a href="Javascript:go('S005510');" title="车辆动态控制 (VDC)(诊断) > 检查模式"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>读取 DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示相同的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">只更换 VDCCM。<a href="Javascript:go('S402744a20');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 更换"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005521j47t06');" title="车辆动态控制 (VDC)(诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC C0075 倒档信号"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005521j47t06"></a><span class="testnum">6.</span>检查其他 DTC 的检测状况。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示任何其他 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。<a href="Javascript:go('S005525');" title="车辆动态控制 (VDC)(诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">出现暂时性接触不良。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

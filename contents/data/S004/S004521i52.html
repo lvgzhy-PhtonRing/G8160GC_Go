@@ -1,0 +1,307 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(4AT) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P0719 制动开关电路低</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(4AT) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S004521i52"></a>DTC P0719 制动开关电路低</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">制动开关故障，输入信号电路开路</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>下坡行驶时，不降档。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>空档控制不起作用。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>左驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06342c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06342c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>右驾车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06297c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06297c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 CAN 通讯的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i52t02');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t02"></a><span class="testnum">2.</span>检查保险丝 (8 号)。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>拆下保险丝 (8 号)。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">保险丝 (8 号)是否熔断？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换保险丝 (8 号)。如果保险丝 (8 号)很容易熔断，修理保险丝 (8 号) 和制动灯开关之间短路的线束。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i52t03');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t03"></a><span class="testnum">3.</span>检查保险丝 (继电器盒)</p>
+<p class="testblock-ptext">拆下继电器盒内的保险丝 (7.5A)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">保险丝 (7.5A) 是否熔断？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换保险丝 (7.5A)。如果更换的保险丝 (7.5A) 很容易熔断，则修理保险丝 (7.5A) 与车身集成单元之间发生短路的线束。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i52t04');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t04"></a><span class="testnum">4.</span>检查车身集成单元。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将斯巴鲁选择监视器连接到数据接口上。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>运行斯巴鲁选择监视器。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>踩下制动踏板。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">6) </span>使用斯巴鲁选择监视器读取&ldquo;Stop Light Switch&rdquo;(停车灯开关) 的数据。<a href="Javascript:go('S010735');" title="LAN 系统 (诊断) > 读取当前数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示&ldquo;ON&rdquo;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i52t05');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i52t06');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t05"></a><span class="testnum">5.</span>检查 TCM。</p>
+<p class="testblock-ptext">使用斯巴鲁选择监视器读取&ldquo;Stop Light Switch&rdquo;(停车灯开关) 的数据。<a href="Javascript:go('S004879');" title="自动变速箱 (诊断)(4AT) > 读取当前数据"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示&ldquo;ON&rdquo;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查接头或线束是否接触不良，并修理故障零件。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。<a href="Javascript:go('S502225');" title="自动变速箱(4AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t06"></a><span class="testnum">6.</span>检查模块体集成单元输入信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开车身集成单元的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>踩下制动踏板。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量车身集成单元与底盘地之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B280) 2 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否大于等于 10 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i52t09');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004521i52t07');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t07"></a><span class="testnum">7.</span>检查模块体集成单元与制动灯开关之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从制动灯开关断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量车身集成单元与制动灯开关之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-bold">不带巡航控制</p>
+<p class="spectext2-normal">(B280) 2 号 &mdash; (B64) 2 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">带巡航控制</p>
+<p class="spectext2-normal">(B280) 2 号 &mdash; (B65) 3 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i52t08');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理车身集成单元与制动灯开关之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t08"></a><span class="testnum">8.</span>检查模块体集成单元与制动灯开关之间的线束接头。</p>
+<p class="testblock-ptext">测量车身集成单元与底盘接地之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B280) 2 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004521i52t09');" title="自动变速箱 (诊断)(4AT) > 有诊断故障码 (DTC) 的诊断程序 > DTC P0719 制动开关电路低"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理车身集成单元与制动灯开关之间短路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004521i52t09"></a><span class="testnum">9.</span>检查是否接触不良。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">制动开关输入信号是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理接触不良的部分。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">检查车身集成单元。</p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

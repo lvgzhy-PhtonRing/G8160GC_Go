@@ -1,0 +1,128 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(5AT) &gt; AWD 警告灯显示 &gt; 检查</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(5AT) &gt; AWD 警告灯显示</p>
+<p class="title-si"><a name="S011a80a10"></a>检查</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">诊断：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>AWD 灯电路开路或短路。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>组合仪表故障</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>TCM 故障</p>
+</div>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>当点火开关转至 ON 时，AWD 灯不点亮。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>发动机启动后，AWD 灯保持点亮。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06218c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06218c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011a80a10t01"></a><span class="testnum">1.</span>检查 AWD 灯。</p>
+<p class="testblock-ptext">将点火开关转到 ON。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">AWD 灯是否点亮？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S011a80a10t02');" title="自动变速箱 (诊断)(5AT) > AWD 警告灯显示 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">执行组合仪表自诊断。 <a href="Javascript:go('S907607a10');" title="仪表/驾驶员信息 > 组合仪表系统 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011a80a10t02"></a><span class="testnum">2.</span>检查 AWD 灯。</p>
+<p class="testblock-ptext">启动发动机。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">AWD 灯是否在发动机启动两秒钟后熄灭？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">当前情况是正常的。返回&ldquo;基本诊断程序&rdquo;。 <a href="Javascript:go('S011501');" title="自动变速箱 (诊断)(5AT) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011a80a10t03');" title="自动变速箱 (诊断)(5AT) > AWD 警告灯显示 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011a80a10t03"></a><span class="testnum">3.</span>检查 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 CAN 通讯的 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S011a80a10t04');" title="自动变速箱 (诊断)(5AT) > AWD 警告灯显示 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S011a80a10t04"></a><span class="testnum">4.</span>检查组合仪表。</p>
+<p class="testblock-ptext">执行组合仪表自诊断。 <a href="Javascript:go('S907607a10');" title="仪表/驾驶员信息 > 组合仪表系统 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">组合仪表是否有故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理组合仪表。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。 <a href="Javascript:go('S552225');" title="自动变速箱(5AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

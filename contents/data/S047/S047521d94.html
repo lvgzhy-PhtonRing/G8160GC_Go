@@ -1,0 +1,231 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2114 转向锁位置信号异常</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521d94"></a>DTC B2114 转向锁位置信号异常</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">电源 CM 与转向锁 CM 之间的模拟数据与串行数据不匹配。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">更换电源 CM 时，连接电池接地端子，则将变为点火 ON。另外，如果拆下蓄电池，则将恢复为蓄电池切断状态。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>转向锁未释放时存在这种状态。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>发动机不能起动。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-00650c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-00650c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<p class="testblock-ptext">利用斯巴鲁选择监视器，读取核对 CM 的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 B2201 与 B2204？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC，执行诊断。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521d94t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2114 转向锁位置信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t02"></a><span class="testnum">2.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认电源 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 6 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 40 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d94t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2114 转向锁位置信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t03"></a><span class="testnum">3.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头与转向锁 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认转向锁 CM 接头与电源 CM 头之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 26 号 &mdash; (B424) 4 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 32 号 &mdash; (B424) 3 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d94t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2114 转向锁位置信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t04"></a><span class="testnum">4.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接电源 CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>在转向上锁 &rarr; 转向解锁状态下，用万用表确认转向锁 CM 与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B424) 4 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d94t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2114 转向锁位置信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换转向锁 CM。 <a href="Javascript:go('S909730a18');" title="安全和锁 > 转向锁 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t05"></a><span class="testnum">5.</span>检查电路线束。</p>
+<p class="testblock-ptext">确认电源 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 26 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 32 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理或更换线束短路。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521d94t06');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2114 转向锁位置信号异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d94t06"></a><span class="testnum">6.</span>检查当前数据。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接断开的接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>利用斯巴鲁选择监视器显示电源 CM 的当前数据&ldquo;Steering unlock SW&rdquo;(转向解锁开关)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>解除转向锁。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否从锁定 (OFF) 变为 &rarr; 解锁 (ON)？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">系统正常。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换电源 CM。 <a href="Javascript:go('S909726a18');" title="安全和锁 > 电源 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

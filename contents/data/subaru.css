@@ -1,0 +1,285 @@
+.ptxt {
+  font-size:10 pt; 
+  /* margin-left:25 px;  */
+}
+
+.servinfo_title {
+  color:#A51D4A; 
+  font-size:17px; 
+  font-weight:bold; 
+/*  font-size:11 pt;  */
+/*  font-weight:bold;  */
+  padding:6px 0px 6px 0px;  
+/*  background-color:#D7E1EE;  */
+  border:#F9AA6F solid;  
+  border-width:0px 0px 1px 0px;  
+/*  margin-bottom:0.5 em;  */
+}
+
+.sct_title {
+	font-size:11 pt; 
+	color:#666666; 
+	font-weight:bold; 
+	padding:2px 2px; 
+        font-family:"Verdana", "Arial"
+}
+
+.si-body {font-size:10pt; line-height:1.5em;}
+.warning {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:0px;}
+.warning-label {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:0px}
+.caution {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:0px}
+.caution-label {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:0px}
+.notice { }
+.notice-label { }
+.note {font-weight:bold;  color:#0066CC;  margin-bottom:0px; margin-top:0px; margin-left:0px;}
+.note-label {font-weight:bold;  color:#0066CC;  margin-bottom:0px; margin-top:0px; margin-left:0px}
+.testblock-test .warning {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:10px;}
+.testblock-test .warning-label {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:10px}
+.testblock-test .caution {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:10px}
+.testblock-test .caution-label {font-weight:bold;  color:#FF3300;  margin-bottom:0px; margin-top:0px; margin-left:10px}
+.testblock-test .notice { }
+.testblock-test .notice-label { }
+.testblock-test .note {font-weight:bold;  color:#0066CC;  margin-bottom:0px; margin-top:0px; margin-left:10px;}
+.testblock-test .note-label {font-weight:bold;  color:#0066CC;  margin-bottom:0px; margin-top:0px; margin-left:10px}
+.coltext {margin-top:10 px;  margin-bottom:10 px;  margin-left:25 px;}
+.col1 {font-weight:bold;  font-size:10pt;}
+.col2 {font-size:10pt;  font-weight:bold;}
+.caption {font-weight:bold;  margin-bottom:0pt;  margin-top:0pt}
+.diagcond-header { }
+.diagcond {margin-top:10 px;  margin-left:20 px;  margin-bottom:10 px;  font-size:10pt;}
+.diagtest {margin-top:10 px;  margin-left:20 px;  margin-bottom:10 px;  font-size:10pt;}
+.testblock-header {text-align:center; background-color:#FFCC99;  font-size:10pt;}
+.testblock-content {font-size:10pt;  background-color:#FFFFCC;}
+.test {margin-left:10px}
+.ques { }
+.res { }
+.act { }
+.question { }
+.result { }
+.toptitle {font-size:11pt;  color:#666666;  font-weight:bold;  padding:2px 2px;  margin-left:0px;  line-height:1.5em;  margin:0pt}
+.title-diagchart {font-weight:bold;  margin-bottom:0pt;  margin-top:0pt;}
+.title-entry {font-weight:bold;}
+.title-figblock {font-weight:bold;  margin-bottom:0pt;  margin-top:0pt}
+.title-list1 {font-weight:bold;  margin-bottom:0pt;  margin-top:0pt;}
+.title-list2 {font-weight:bold;  margin-bottom:0pt;  margin-top:0pt;}
+.title-shortcat { }
+.title-sicat { }
+.title-sigroup { }
+.title-si {font-size:11pt;  font-weight:bold;  padding:2px 2px; background-color:#D7E1EE; border:#9CAEC6 solid; border-width:2px 0px;  margin :0pt}
+.sitopic-normal {font-size:10pt;  font-weight:bold;  margin-bottom:0pt; margin-top:0.5em;  margin-left:0px;}
+.sitopic-num { }
+.sitopic-bullet {font-size:10pt;  font-weight:bold;  margin-bottom:0pt; margin-top:0.5em; margin-left:-10px;}
+.title-specblock {font-weight:bold;  color:#339966;  margin-top:0px; margin-bottom:0px;}
+.title-specblock-diag {font-size:10pt;}
+.title-specblock-table {font-size:10pt;}
+.title-ssi  {font-size:10pt;  margin-left: 0px;  font-weight:bold;  margin-top:0.5 em;  margin-bottom:0pt}
+.title-tableblock {font-weight:bold;text-align: left}
+.title-tablenote {font-weight:bold;}
+.title-testblock {font-weight:bold; margin-bottom:0pt;  margin-top:0pt;}
+.title-stitle {font-weight:bold;}
+.pdficon {margin-bottom:5px}
+.graphic-block { }
+.graphic {margin-top:10 px;  margin-bottom:0 px;  margin-left:25 px;}
+.list1  {margin-left:0px;}
+.act .list1 .note .list2 {margin-left:0px;}
+.act .list1 .caution .list2 {margin-left:0px;}
+.act .list1 .warning .list2 {margin-left:0px;}
+.res .list1 .note .list2 {margin-left:0px;}
+.res .list1 .caution .list2 {margin-left:0px;}
+.res .list1 .warning .list2 {margin-left:0px;}
+.graphic-wiring {margin-bottom:0px;}
+.pdf-graphic-block {margin-top:10px;  margin-left:25px;  padding:5px;  width:535px;  border:#9CAEC6 solid 1px}
+.list2{margin-left:15px;}
+.list3 {margin-left:30px;}
+.list4 {margin-left:45px;}
+.list5{ }
+.list1-num{ }
+.list2-num{ }
+.list3-num{ }
+.list4-num{ }
+.list5-num{ }
+.step1 {margin-left:15px;}
+.step2 {margin-left:30px;}
+.step3 {margin-left:45px;}
+.step4 {margin-left:60px;}
+.step5 {margin-left:75px;}
+.step1-num {font-size:11 pt;  font-weight:bold; font-style:italic;  color:#003399;}
+.step2-num{ }
+.step3-num{ }
+.step4-num{ }
+.step5-num{ }
+.test1 {margin-left:15px;}
+.test2 {margin-left:15px;}
+.test3 {margin-left:15px;}
+.test4 {margin-left:15px;}
+.test1-num { }
+.test2-num { }
+.test3-num { }
+.test4-num { }
+.testnum { }
+.specblock {font-size:10pt; color:#339966; margin-left:25 px;}
+.si-body .specblock {font-size:10pt; color:#339966; margin-left:0 px;}
+.testblock-test .test1 .specblock {font-size:10pt; color:#339966; margin-left:10px;}
+
+.specpara {margin-left:15px;}
+.spectext1-bold {font-weight:bold;  font-style:normal;  margin-top:0px;  margin-bottom:0px;  margin-left:0px;}
+.spectext1-normal  {font-weight:normal;  font-style:normal;  margin-top:0px;  margin-bottom:0px;}
+.spectext2-normal {font-weight:normal;  font-style:normal;  margin-top:0px;  margin-bottom:0px;}
+.spectext {font-weight:normal;  font-style:normal;  margin-top:0px; margin-bottom:0px;}
+.testblock-test-content{ }
+.testblock-title-testblock {font-weight:bold;  text-align:center;  background-color:#999966;}
+.testblock-question-content {font-size:10 pt;  line-height:1.5em;  text-align:left;  background-color:#FFFFCC;}
+.testblock-content-question {font-size:10 pt;  line-height:1.5em;  text-align:left;  background-color:#FFFFCC;}
+.testblock-label-question {font-size:10 pt;  text-align:center;  background-color:#999966;}
+.testblock-label-yes {font-size:10 pt;  text-align:center; background-color:#999966;}
+.testblock-label-no {font-size:10 pt;  text-align:center; background-color:#999966;}
+.testblock-content-yes {font-size:10 pt;  line-height:1.5em;  text-align:left;  background-color:#FFFFCC;}
+.testblock-content-no {font-size:10 pt;  line-height:1.5em;  text-align:left;  background-color:#FFFFCC;}
+.topic {margin-left:15px;}
+.table {margin-top:15 px;  margin-left:25 px;  margin-bottom:15 px;}
+.thead {font-size:10pt;  padding:1pt;  font-weight:bold;}
+.tbody {font-size:10pt;  padding:1pt;}
+.table-row {font-size:10pt;}
+.calltable-block {margin-top:3pt; margin-bottom:8pt}
+.calltable {margin-left:12px;  font-size:8 pt;  color:#3333CC;}
+.tablenote { margin-left:5px; margin-top:0px; margin-bottom:0px}
+.tablenote-warning-list1-number {font-size:10pt; margin-top:0px; margin-bottom:0px;}
+.tablenote-caution-list1-number {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-note-list1-number {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-notice-list1-number { }
+.tablenote-warning-list1-nolabel {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-caution-list1-nolabel  {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-note-list1-nolabel {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-notice-list1-nolabel { }
+.tablenote-warning-list2-number { }
+.tablenote-caution-list2-number { }
+.tablenote-note-list2-number { }
+.tablenote-notice-list2-number { }
+.tablenote-warning-list2-nolabel { }
+.tablenote-caution-list2-nolabel  { }
+.tablenote-note-list2-nolabel { }
+.tablenote-notice-list2-nolabel { }
+.tablenote-warning-list3-number { }
+.tablenote-caution-list3-number { }
+.tablenote-note-list3-number { }
+.tablenote-notice-list3-number { }
+.tablenote-warning-list3-nolabel { }
+.tablenote-caution-list3-nolabel  { }
+.tablenote-note-list3-nolabel { }
+.tablenote-notice-list3-nolabel { }
+.tablenote-warning-list1-number-para {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-caution-list1-number-para { }
+.tablenote-note-list1-number-para { font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-notice-list1-number-para { }
+.tablenote-warning-list1-nolabel-para {font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-caution-list1-nolabel-para { }
+.tablenote-note-list1-nolabel-para { font-size:10pt;  margin-top:0px;  margin-bottom:0px;}
+.tablenote-notice-list1-nolabel-para { }
+.tablenote-warning-list2-number-para { }
+.tablenote-caution-list2-number-para { }
+.tablenote-note-list2-number-para { }
+.tablenote-notice-list2-number-para { }
+.tablenote-warning-list2-nolabel-para { }
+.tablenote-caution-list2-nolabel-para { }
+.tablenote-note-list2-nolabel-para { }
+.tablenote-notice-list2-nolabel-para { }
+.tablenote-warning-list3-number-para { }
+.tablenote-caution-list3-number-para { }
+.tablenote-note-list3-number-para { }
+.tablenote-notice-list3-number-para { }
+.tablenote-warning-list3-nolabel-para { }
+.tablenote-caution-list3-nolabel-para { }
+.tablenote-note-list3-nolabel-para { }
+.tablenote-notice-list3-nolabel-para { }
+.torquedata-head {font-weight:bold;  font-style:italic;}
+.torquedata {font-weight:bold; font-style:italic;  margin-left:10pt;}
+.torquedata-para {font-weight:bold; font-style:italic;  margin-left:10pt;}
+.ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.act-ptext { font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.caution-ptext { font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.cond-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.entry-ptext {font-size:10pt;  line-height:1.5em;  margin-top:0pt; margin-bottom:0pt;}
+.entry-ptext-para {font-size:10pt;  line-height:1.5em;  margin-top:0pt; margin-bottom:0pt;}
+.calltable .entry-ptext  {font-size:10pt;  line-height:1.5em;  margin-top:0pt; margin-bottom:0pt;}
+.tbody .list1-ptext {font-size:10pt;  line-height:1.5em;  margin-top:0pt; margin-bottom:0pt;}
+.tbody .list1-ptext-para {font-size:10pt;  line-height:1.5em;  margin-top:0pt; margin-bottom:0pt;}
+.tbody .list2-ptext { }
+.tbody .list2-ptext-para { }
+.list1-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.list2-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.list3-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.list4-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.no-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.note-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.notice-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.psrc-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.si-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.sitopic-ptext {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.specblock-ptext  { font-weight:bold;  font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.ssi-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step1-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step2-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step3-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step4-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step5-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.t1-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.t2-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.t3-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.t4-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.tableblock-ptext  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.tablenote-ptext  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.testblock-ptext  {font-size:10pt; margin-top:0pt; margin-bottom:0pt; margin-left:0pt;}
+.warning-ptext  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.yes-ptext  {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.act-ptext-para {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.caution-ptext-para { font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.cond-ptext-para {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.list1-ptext-para {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.list2-ptext-para {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.list3-ptext-para {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.list4-ptext-para  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.no-ptext-para  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.note-ptext-para  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.notice-ptext-para  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.psrc-ptext-para { font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.si-ptext-para  {font-size:10pt; margin-top:0pt; margin-bottom:0pt;}
+.sitopic-ptext-para { font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.specblock-ptext-para  {font-weight:bold;  font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.ssi-ptext-para  { font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.step1-ptext-para { font-size:10pt;  margin-top:0pt;  margin-bottom:0pt;}
+.step2-ptext-para {font-size:10pt;  margin-top:0pt;  margin-bottom:0pt;}
+.step3-ptext-para { font-size:10pt;  margin-top:0pt;  margin-bottom:0pt;}
+.step4-ptext-para { font-size:10pt;  margin-top:0pt;  margin-bottom:0pt;}
+.step5-ptext-para { font-size:10pt;  margin-top:0pt;  margin-bottom:0pt;}
+.t1-ptext-para {font-size:10pt;  margin-top:0pt; margin-bottom:0pt;}
+.t2-ptext-para  {font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.t3-ptext-para  {font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.t4-ptext-para  {font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.tableblock-ptext-para  { font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.tablenote-ptext-para  { font-size:10pt; margin-top:0pt;  margin-bottom:0pt; padding:0pt;}
+.testblock-ptext-para  { font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.warning-ptext-para  { font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+.yes-ptext-para  { font-size:10pt; margin-top:0pt;  margin-bottom:0pt;}
+emphasis {font-weight:bold;}
+.bold { font-weight:bold;}
+.italic {font-style:italic;}
+.bolditalic {font-weight:bold; font-style:italic;}
+.underline {text-decoration:underline;}
+.smallcaps {font-variant:small-caps;}
+.plain { }
+.overline {text-decoration:line-through;}
+.strikethrough {text-decoration:overline;}
+.testblock-body {font-size:10pt; line-height:1.5em;}
+.testblock-title-testblock {font-weight:bold; font-size:10pt; background-color:#999966;}
+.testblock-label-question {font-weight:bold; font-size:10pt; background-color:#999966;}
+.testblock-label-yes {font-weight:bold; font-size:10pt; background-color:#999966; text-align:center;}
+.testblock-label-no {font-weight:bold; font-size:10pt; background-color:#999966; text-align:center;}
+.testblock-test { font-size:10 pt; line-height:1.5em; background-color:#FFFFCC;}
+.testblock-question {font-size:10 pt; line-height:1.5em; text-align:left; background-color:#FFFFCC;}
+.testblock-yes {font-size:10 pt; line-height:1.5em; text-align:left; background-color:#FFFFCC;}
+.testblock-no { font-size:10 pt; line-height:1.5em; text-align:left; background-color:#FFFFCC;}
+.testblock-question-block {margin-top:10px;}
+.testblock { margin-left:15px;}
+.testblock-test-block { }
+.symbol {font-family:symbol;}
+.xreficon {margin-top:1pt}

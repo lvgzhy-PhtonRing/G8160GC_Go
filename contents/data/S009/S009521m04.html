@@ -1,0 +1,107 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>发动机防盗锁止系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P1578 仪表故障</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">发动机防盗锁止系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S009521m04"></a>DTC P1578 仪表故障</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>组合仪表和车身集成单元之间的参考码不兼容</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>车身集成单元和 ECM 之间通讯故障</p>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S009521m04t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<p class="testblock-ptext">使用斯巴鲁选择监视器读取车身集成单元的 DTC。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否检测到 DTC B1401？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S009521m04t02');" title="发动机防盗锁止系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1578 仪表故障"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S009521h39');" title="发动机防盗锁止系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1572 IMM 电路故障 (天线电路除外)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S009521m04t02"></a><span class="testnum">2.</span>检查 LAN 通讯系统。</p>
+<p class="testblock-ptext">检测 LAN 通讯系统。<a href="Javascript:go('S010501');" title="LAN 系统 (诊断) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示车身集成单元的 DTC U1300，U1301，U1302，B1100 或 B1101？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。<a href="Javascript:go('S010525');" title="LAN 系统 (诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S009521m04t03');" title="发动机防盗锁止系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1578 仪表故障"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S009521m04t03"></a><span class="testnum">3.</span>检查组合仪表。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>注册发动机防盗锁止。请参阅&ldquo;斯巴鲁选择监视器的计算机应用程序帮助&rdquo;。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>启动发动机。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">发动机能否起动？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">系统正常。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换组合仪表。<a href="Javascript:go('S907488a18');" title="仪表/驾驶员信息 > 组合仪表 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+<p class="note-label">注:</p>
+<div class="note">
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>如果更换组合仪表，务必要注册发动机防盗锁止。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>同时更换组合仪表和车身集成单元时，注册不能完成。这时，需要重新在车身集成单元内写入安全 ID。</p>
+</div>
+</div>
+</div>
+</body>
+</html>

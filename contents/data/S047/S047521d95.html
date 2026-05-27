@@ -1,0 +1,262 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2115 车速传感器异常检测</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521d95"></a>DTC B2115 车速传感器异常检测</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">车速传感器输出异常信号。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">更换电源 CM 时，连接电池接地端子，则将变为点火 ON。另外，如果拆下蓄电池，则将恢复为蓄电池切断状态。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>汽油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01394c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01394c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>柴油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01395c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01395c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t01"></a><span class="testnum">1.</span>检查 DTC。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>以大约 30 km/h 或以上的时速驾驶 30 秒钟。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>利用斯巴鲁选择监视器读取电源 CM DTC。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否只显示 B2115？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d95t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">请参阅 B2116 的车速信号错误。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t02"></a><span class="testnum">2.</span>检查组合仪表。</p>
+<p class="testblock-ptext">执行组合仪表自诊断。<a href="Javascript:go('S907607a1003');" title="仪表/驾驶员信息 > 组合仪表系统 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">执行组合仪表自诊断是否 OK？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d95t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换组合仪表。<a href="Javascript:go('S907488a18');" title="仪表/驾驶员信息 > 组合仪表 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t03"></a><span class="testnum">3.</span>检查当前数据。</p>
+<p class="testblock-ptext">驾驶时，利用斯巴鲁选择监视器确认车身集成单元的当前数据&ldquo;Front Wheel Speed&rdquo;(前轮速度)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">根据驾驶条件，数据是增大还是减小？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换组合仪表。<a href="Javascript:go('S907488a18');" title="仪表/驾驶员信息 > 组合仪表 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521d95t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t04"></a><span class="testnum">4.</span>检查当前数据。</p>
+<p class="testblock-ptext">驾驶时，利用斯巴鲁选择监视器显示 ECM 的当前数据&ldquo;Vehicle Speed Signal&rdquo;(车速信号)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">根据驾驶条件，数据是增大还是减小？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换组合仪表。<a href="Javascript:go('S907488a18');" title="仪表/驾驶员信息 > 组合仪表 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521d95t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t05"></a><span class="testnum">5.</span>检查当前数据。</p>
+<p class="testblock-ptext">驾驶时，利用斯巴鲁选择监视器分别确认 4 个轮胎的 VDC CM 当前数据&ldquo;Vehicle Speed Signal&rdquo;(车速信号)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">根据驾驶条件，4 个轮胎的数据是否都按相同的指标进行增加或减小？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d95t06');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">检查 VDC CM 车速信号电路。<a href="Javascript:go('S005501');" title="车辆动态控制 (VDC)(诊断) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t06"></a><span class="testnum">6.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开 VDC CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将点火开关从 OFF 转动到 ON 时，用万用表测量 VDC CM 接头与底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B310) 33 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否变为小于 1 V &rarr; 大于等于 8 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d95t07');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">检查 VDC CM 车速信号电路。<a href="Javascript:go('S005501');" title="车辆动态控制 (VDC)(诊断) > 基本诊断程序"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t07"></a><span class="testnum">7.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开组合仪表接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>用万用表确认 VDC CM 接头与组合仪表之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B310) 33 号 &mdash; (i10) 31 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521d95t08');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2115 车速传感器异常检测"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521d95t08"></a><span class="testnum">8.</span>检查组合仪表。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接 VDC CM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>利用示波器确认组合仪表的输入信号(脉冲)。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(i10) 31 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">脉冲周期是否随着速度的增大而变短？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换组合仪表。<a href="Javascript:go('S907488a18');" title="仪表/驾驶员信息 > 组合仪表 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">替换 VDC CM。<a href="Javascript:go('S402744a18');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

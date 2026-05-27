@@ -1,0 +1,97 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>车辆动态控制 (VDC)(诊断) &gt; 警告灯点亮模式 &gt; VDC 指示灯未熄灭</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">车辆动态控制 (VDC)(诊断) &gt; 警告灯点亮模式</p>
+<p class="title-si"><a name="S005531e53"></a>VDC 指示灯未熄灭</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">检测条件：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>组合仪表故障</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>CAN 通讯错误</p>
+</div>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">启动发动机后，VDC 指示灯保持打开的状态。</p>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005531e53t01"></a><span class="testnum">1.</span>读取 DTC。</p>
+<p class="testblock-ptext">读取 DTC。 <a href="Javascript:go('S005508');" title="车辆动态控制 (VDC)(诊断) > 读取诊断故障码 (DTC)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否显示 DTC？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 DTC 执行诊断。 <a href="Javascript:go('S005525');" title="车辆动态控制 (VDC)(诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005531e53t02');" title="车辆动态控制 (VDC)(诊断) > 警告灯点亮模式 > VDC 指示灯未熄灭"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005531e53t02"></a><span class="testnum">2.</span>检查 LAN 系统。</p>
+<p class="testblock-ptext">执行 LAN 系统诊断。 <a href="Javascript:go('S010508a16');" title="LAN 系统 (诊断) > 读取诊断故障码 (DTC) > 操作"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">LAN 系统中是否存在故障？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">根据 LAN 系统的 DTC 进行诊断。 <a href="Javascript:go('S010525');" title="LAN 系统 (诊断) > 诊断故障码 (DTC) 清单"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S005531e53t03');" title="车辆动态控制 (VDC)(诊断) > 警告灯点亮模式 > VDC 指示灯未熄灭"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S005531e53t03"></a><span class="testnum">3.</span>检查组合仪表。</p>
+<p class="testblock-ptext">检查组合仪表。 <a href="Javascript:go('S907607a10');" title="仪表/驾驶员信息 > 组合仪表系统 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">组合仪表是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">只更换 VDCCM。 <a href="Javascript:go('S402744a20');" title="车辆动态控制系统 (VDC) > VDC 控制模块和液压控制单元 (VDCCM&amp;H/U) > 更换"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换组合仪表。 <a href="Javascript:go('S907488');" title="仪表/驾驶员信息 > 组合仪表"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

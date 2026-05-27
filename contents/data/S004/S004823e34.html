@@ -1,0 +1,642 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>自动变速箱 (诊断)(4AT) &gt; 斯巴鲁选择监视器通讯诊断程序 &gt; 不能初始化通讯</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">自动变速箱 (诊断)(4AT) &gt; 斯巴鲁选择监视器通讯诊断程序</p>
+<p class="title-si"><a name="S004823e34"></a>不能初始化通讯</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">诊断：</span></p>
+<p class="si-ptext-para">线束接头故障</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">斯巴鲁选择监视器通讯故障</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('at-06298c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/at-06298c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t01"></a><span class="testnum">1.</span>检查 TCM 接头的安装情况。</p>
+<p class="testblock-ptext">将点火开关转至 OFF。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">TCM 接头是否连至 TCM？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t02');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">将接头连至 TCM。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t02"></a><span class="testnum">2.</span><span class="bold">检查斯巴鲁选择监视器的电源电路。</span></p>
+<p class="testblock-ptext">测量数据接口与底盘接地之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B40) 16 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否大于等于 10 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t03');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理蓄电池与数据接口之间的线束接头，以及接触不良的接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t03"></a><span class="testnum">3.</span>检查斯巴鲁选择监视器接地电路。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>从 ECM 上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>测量数据接口与 ECM 之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-bold">非涡轮增压车型</p>
+<p class="spectext2-normal">(B40) 4 号 &mdash; 底盘接地：<br> (B40) 5 号 &mdash; (B136) 4 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">涡轮增压车型</p>
+<p class="spectext2-normal">(B40) 4 号 &mdash; (B136) 6 号：<br> (B40) 5 号 &mdash; (B136) 6 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t05');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理数据接口与 ECM 之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t05"></a><span class="testnum">4.</span>检查斯巴鲁选择监视器接地电路。</p>
+<p class="testblock-ptext">测量数据接口与底盘接地之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B40) 16 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t06');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理数据接口与接地端子之间短路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t06"></a><span class="testnum">5.</span>检查发动机接地电路。</p>
+<p class="testblock-ptext">检查发动机接地电路。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">发动机接地电路是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t07');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 ECM 的接地电路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t07"></a><span class="testnum">6.</span>检查斯巴鲁选择监视器的通讯情况。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>检查与变速箱的通讯。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">斯巴鲁选择监视器上是否显示系统名称？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t12');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t08');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t08"></a><span class="testnum">7.</span>检查斯巴鲁选择监视器的通讯情况。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开 TCM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>检查与发动机系统的通讯。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">斯巴鲁选择监视器上是否显示系统名称？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t10');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t09');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t09"></a><span class="testnum">8.</span>检查 TCM 的输出信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将接头连到 TCM 上。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>从数据接口 (B40) 7 号，断开除 TCM 和 ECM 外的控制模块接口。</p>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">断开安全气囊控制模块的接头时，务必遵守 AB 部分的的注意事项。<a href="Javascript:go('S802001a03');" title="安全气囊系统 > 概述 > 注意"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">4) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">5) </span>检查与变速箱系统的通讯。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">斯巴鲁选择监视器上是否显示系统名称？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查各控制模块。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t10');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t10"></a><span class="testnum">9.</span>检查各个控制模块与数据接口之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开所有连接至数据接口 (B40) 7 号的控制模块接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量数据接口和底盘接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B40) 7 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否大于等于 1 M&#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t11');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">检查各控制模块与数据接口之间的线束和接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t11"></a><span class="testnum">10.</span>检查 TCM 的输出信号。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>测量数据接口与底盘接地之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B40) 7 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否大于等于 1 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">检查各控制模块与数据接口之间的线束和接头。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t12');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t12"></a><span class="testnum">11.</span>检查 TCM 与数据接口之间的线束接头。</p>
+<p class="testblock-ptext">测量 TCM 接头与数据接口之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B40) 7 号 &mdash; (B54) 8 号：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t13');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">检查 TCM 与数据接口之间的线束和接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t13"></a><span class="testnum">12.</span>检查变速箱线束接头的安装情况。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">变速箱线束接头是否连接到隔板线束接头？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t14');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">将隔板线束接头连至变速箱线束接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t14"></a><span class="testnum">13.</span>检查接头是否接触不良。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">控制模块电源和数据接口是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理接触不良的部分。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t15');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t15"></a><span class="testnum">14.</span>检查 TCM 电源。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>从 TCM 断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量 TCM 接头与底盘接地之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 25 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 26 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 27 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否为 10 &mdash; 13 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t17');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t16');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t16"></a><span class="testnum">15.</span>检查 M/B 保险丝 (12 号)。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>拆下保险丝 (12 号)。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">保险丝 (12 号)是否熔断？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换保险丝。如果更换的保险丝很容易熔断，修理保险丝和 TCM 之间短路的线束。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理保险丝和 TCM，或者保险丝和蓄电池之间开路的线束，以及接触不良的接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t17"></a><span class="testnum">16.</span>检查点火电源电路。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转到 ON。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>测量 TCM 接头与底盘接地之间的点火电源电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 1 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 2 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否为 10 &mdash; 13 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t19');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S004823e34t18');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t18"></a><span class="testnum">17.</span>检查 F/B 保险丝 (12 号)。</p>
+<p class="testblock-ptext">拆下保险丝 (12 号)。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">保险丝 (12 号)是否熔断？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换保险丝。如果更换的保险丝很容易熔断，修理保险丝和 TCM 之间短路的线束。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理保险丝和 TCM，或者保险丝和蓄电池之间开路的线束，以及接触不良的接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t19"></a><span class="testnum">18.</span>检查 TCM 和变速箱之间的线束接头。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>从 TCM 和变速箱上断开接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>测量 TCM 和变速箱接头之间的线束电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B54) 20 号 &mdash; (B11) 20 号：<br> (B54) 21 号 &mdash; (B11) 20 号：<br> (B54) 22 号 &mdash; (B11) 19 号：<br> (B54) 23 号 &mdash; (B11) 19 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t20');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理 TCM 与变速箱线束接头之间开路的线束，以及接触不良的接头。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t20"></a><span class="testnum">19.</span>检查变速箱和变速箱接地之间的线束接头。</p>
+<p class="testblock-ptext">测量变速箱与变速箱接地之间线束的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 19 号 &mdash; 变速箱接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(T4) 20 号 &mdash; 变速箱接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 1 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S004823e34t21');" title="自动变速箱 (诊断)(4AT) > 斯巴鲁选择监视器通讯诊断程序 > 不能初始化通讯"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理变速箱接头和变速箱接地之间开路的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S004823e34t21"></a><span class="testnum">20.</span>检查接头是否接触不良。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">TCM 电源、接地和数据接口是否接触不良？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">修理接头。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 TCM。<a href="Javascript:go('S502225');" title="自动变速箱(4AT) > 变速箱控制模块 (TCM)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC P1572 IMM 电路故障 (天线电路除外)</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521h39"></a>DTC P1572 IMM 电路故障 (天线电路除外)</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">ID 代码盒与 ECM 之间通信错误</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<p class="si-ptext-para">发动机不能起动。</p>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>汽油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01387c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01387c.png">
+</p></div>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>柴油发动机车型</p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01403c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01403c.png">
+</p></div>
+</div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521h39t01"></a><span class="testnum">1.</span>检查当前数据。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>利用斯巴鲁选择监视器检查核对 CM 数据。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>显示下一数据。&ldquo;防盗锁系统&rdquo;&ldquo;发动机启动&rdquo;&ldquo;解锁确认&rdquo;</p>
+<div class="specblock">
+<p class="specblock-ptext">数据</p>
+<div class="specpara">
+<p class="spectext1-normal">发动机防盗锁止 = 不设定:</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">发动机启动 = 发动机启动许可:</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">解锁确认 = 确认:</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">数据显示是否为上述内容？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521h39t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1572 IMM 电路故障 (天线电路除外)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">根据现象进行诊断。<a href="Javascript:go('S047619a1020');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 用现象诊断 > 检查"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521h39t02"></a><span class="testnum">2.</span>检查当前数据。</p>
+<p class="testblock-ptext">在踩下制动踏板 (AT 车型) 或离合器踏板 (MT 车型) 同时按住按钮点火开关之时，利用斯巴鲁选择监视器检查核对 CM 数据。</p>
+<div class="specblock">
+<p class="specblock-ptext">数据</p>
+<div class="specpara">
+<p class="spectext1-normal">EGI 编码接收状态=接收：</p>
+</div>
+</div>
+<p class="note-label">注:</p>
+<div class="note">
+<p class="note-ptext">如果显示&ldquo;Reception&rdquo;(收到)，则状态在 10 秒内变为&ldquo;Not yet received&rdquo;(未收到)。再次执行检查时，将点火转开关至 OFF 后再进行检查。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">数据显示是否为上述内容？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521h39t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1572 IMM 电路故障 (天线电路除外)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换 ID 代码盒和 ECM 之间的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521h39t03"></a><span class="testnum">3.</span>检查电路线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>断开 ID 代码盒接头与 ECM 接头。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">3) </span>用万用表测量 ID 代码盒接头与 ECM 之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-bold">涡轮增压车型</p>
+<p class="spectext2-normal">(B422) 5 号 &mdash; (B136) 19 号：<br> (B422) 6 号 &mdash; (B135) 16 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">非涡轮增压车型</p>
+<p class="spectext2-normal">(B422) 5 号 &mdash; (B135) 24 号：<br> (B422) 6 号 &mdash; (B135) 25 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-bold">柴油发动机车型</p>
+<p class="spectext2-normal">(B422) 5 号 &mdash; (B134) 50 号：<br> (B422) 6 号 &mdash; (B134) 50 号：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 10 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521h39t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1572 IMM 电路故障 (天线电路除外)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换 ID 代码盒和 ECM 之间的线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521h39t04"></a><span class="testnum">4.</span>检查电路线束。</p>
+<p class="testblock-ptext">用万用表测量 ID 代码盒接头与底盘接地之间的电阻。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B422) 8 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电阻是否小于 10 &#8486;？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521h39t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC P1572 IMM 电路故障 (天线电路除外)"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521h39t05"></a><span class="testnum">5.</span>检查 ECM。</p>
+<p class="testblock-ptext">将使用相同 ECM 的其他正常运行的车辆 (带按钮启动) 上的 ECM 安装至要诊断的车辆。</p>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">ECM 注册是否完成？并且发动机能否起动？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换 ECM。<a href="Javascript:go('S145049a18');" title="燃油喷射 (燃油系统)(H4DOTC) > 发动机控制模块 (ECM) > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> <a href="Javascript:go('S1d5049a18');" title="燃油喷射 (燃油系统)(H4DOTC DIESEL) > 发动机控制模块 (ECM) > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a> 将其他车辆上的 ECM 安装至原车辆。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换 ID 代码盒。<a href="Javascript:go('S909766a18');" title="安全和锁 > ID 代码盒 > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>

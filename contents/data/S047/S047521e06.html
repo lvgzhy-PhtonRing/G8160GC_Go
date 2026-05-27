@@ -1,0 +1,259 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序 &gt; DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常</title>
+<link rel="stylesheet" href="../subaru.css" type="text/css">
+<script language="JavaScript" type="text/JavaScript" src="../honbun.js"></script>
+</head>
+<body class="si-body">
+<p class="toptitle">通过按钮启动进行无钥匙访问系统 (诊断) &gt; 有诊断故障码 (DTC) 的诊断程序</p>
+<p class="title-si"><a name="S047521e06"></a>DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常</p>
+<div class="si-body">
+<p class="si-ptext"><span class="bold">DTC 检测条件：</span></p>
+<p class="si-ptext-para">保险丝熔断，保险丝与电源 CM 之间的线束发生开路或短路，或者电源 CM 或电源 CM 与继电器之间的 IG 系统内部电路发生短路。</p>
+<p class="si-ptext-para"><span class="bold">故障症状：</span></p>
+<div class="list1">
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>点火 ON 时，并非所有的功能都进行操作。</p>
+<p class="list1-ptext"><span class="list1-num">&bull;  </span>IG 继电器 1 (按钮启动)，IG 继电器 2 (按钮启动)及附件继电器(按钮启动)均不进行操作。</p>
+</div>
+<p class="caution-label">注意:</p>
+<div class="caution">
+<p class="caution-ptext">更换电源 CM 时，连接电池接地端子，则将变为点火 ON。另外，如果拆下蓄电池，则将恢复为蓄电池切断状态。</p>
+</div>
+<p class="si-ptext-para"><span class="bold">布线图：</span></p>
+<div class="pdf-graphic-block">
+<p class="pdficon"><a href="javascript:openPDF('sl-01227c.pdf')"><img src="../../image/pdficon.gif" border="0"></a></p>
+<p class="graphic-wiring"><img src="../grph_ent/sl-01227c.png">
+</p></div>
+<div class="diagtest">
+<table frame="all" border=1 cellspacing=0 cellpadding=2>
+<thead>
+<tr class="testblock-header"><td>步骤</td><td>检查</td><td>是</td><td>否</td></tr>
+</thead>
+<tbody>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t01"></a><span class="testnum">1.</span>检查保险丝。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>将点火开关转至 OFF。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>检查保险丝 (FB-18 7 号)。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">保险丝是否熔断？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">更换保险丝。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext"><a href="Javascript:go('S047521e06t02');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t02"></a><span class="testnum">2.</span>检查线束。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>断开电源 CM 接头 (B420)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>测量电源 CM 接头与底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 12 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 33 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否大于等于 10 V？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e06t03');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理线束的开路或短路电路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t03"></a><span class="testnum">3.</span>检查线束。</p>
+<p class="testblock-ptext">确认电源 CM 接头与底盘地线之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 6 号 &mdash; 底盘接地：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 40 号 &mdash; 底盘接地：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e06t04');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理开路的线束或更换线束。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t04"></a><span class="testnum">4.</span>检查 IG 继电器 1 (按钮启动)。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>拆下 IG 继电器 1 (按钮启动)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>检查 IG 继电器 1 (按钮启动)。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">继电器是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e06t05');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换继电器。<a href="Javascript:go('S909861a18');" title="安全和锁 > IG 继电器 1 (按钮启动) > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t05"></a><span class="testnum">5.</span>检查 IG 继电器 2 (按钮启动)。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>拆下 IG 继电器 2 (按钮启动)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>检查 IG 继电器 2 (按钮启动)。</p>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">继电器是否正常？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e06t06');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换继电器。<a href="Javascript:go('S909862a18');" title="安全和锁 > IG 继电器 2 (按钮启动) > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t06"></a><span class="testnum">6.</span>检查线束。</p>
+<p class="testblock-ptext">测量继电器支架端子与电源 CM 接头之间的导通。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 34 号 &mdash; (B425) 34 号：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 35 号 &mdash; (B425) 38 号：</p>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">是否导通？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext"><a href="Javascript:go('S047521e06t07');" title="通过按钮启动进行无钥匙访问系统 (诊断) > 有诊断故障码 (DTC) 的诊断程序 > DTC B2107 IGN 系统保险丝发生开路或 IGN 电路异常"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">修理或更换线束开路。</p>
+</div>
+</td>
+</tr>
+<tr valign="top" class="testblock-content">
+<td>
+<div class="test">
+<p class="title-testblock"><a name="S047521e06t07"></a><span class="testnum">7.</span>检查电源 CM。</p>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">1) </span>连接电源 CM 接头，连接 IG 继电器 1 (按钮启动)与 IG 继电器 2 (按钮启动)。</p>
+</div>
+<div class="test1">
+<p class="t1-ptext"><span class="t1-num">2) </span>将点火开关从 OFF 转动到 ON 时，用万用表测量电源 CM 接头与端子以及底盘地线之间的电压。</p>
+<div class="specblock">
+<p class="specblock-ptext">接头&amp;端子</p>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 34 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+<div class="specpara">
+<p class="spectext1-normal">(B420) 35 号 (+) &mdash; 底盘接地 (&minus;)：</p>
+</div>
+</div>
+</div>
+</div>
+</td>
+<td>
+<div class="ques">
+<p class="question">电压是否发生从小于 1 V &rarr; 大于等于 +B-2 V 的变化？</p>
+</div>
+</td>
+<td>
+<div class="res">
+<p class="yes-ptext">系统正常。</p>
+</div>
+</td>
+<td>
+<div class="act">
+<p class="no-ptext">更换电源 CM。<a href="Javascript:go('S909726a18');" title="安全和锁 > 电源 CM > 拆卸"><img class="xreficon" src="../image/btn_link.gif" border="0" align="absmiddle"></a></p>
+</div>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+</body>
+</html>
