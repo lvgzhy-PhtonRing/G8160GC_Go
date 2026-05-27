@@ -1,0 +1,19 @@
+# 本项目为 Go 项目，非 Python 项目。
+# 此文件记录编译环境要求（仅供参考）。
+
+# --- Go 版本要求 ---
+# Go >= 1.21
+# 下载: https://go.dev/dl/
+
+# --- 编译命令 ---
+# cd server
+# go build -o ../G8160GC_manual.exe .
+
+# --- Go 模块依赖 ---
+# 本项目仅使用 Go 标准库，无第三方依赖。
+# go.mod 中无 require 条目。
+
+# --- 运行环境 ---
+# 目标系统: Windows (amd64)
+# 可交叉编译: GOOS=linux GOARCH=amd64 go build ...
+#            GOOS=darwin GOARCH=amd64 go build ...

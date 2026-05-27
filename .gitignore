@@ -1,0 +1,27 @@
+# 本仓库仅包含服务器源码和入口页面，不包含斯巴鲁手册数据。
+
+# --- 编译产物 ---
+G8160GC_manual.exe
+*.exe
+
+# --- 备份文件 ---
+*_old.html
+*.bak
+
+# --- 斯巴鲁手册数据（版权内容，不纳入版本控制）---
+contents/
+car_info.ci
+localorcd.js
+install/
+
+# --- Go 编译缓存 ---
+server/tmp/
+*.test
+
+# --- Claude Code 配置 ---
+.claude/
+
+# --- 系统文件 ---
+Thumbs.db
+.DS_Store
+desktop.ini

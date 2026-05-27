@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUBARU FORESTER 维修手册</title>
+<style>
+  *, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+    overflow: hidden;
+    font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", sans-serif;
+    background: #1a1f25;
+  }
+
+  /* ===== Loading Screen ===== */
+  #loading {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #1a1f25;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+  }
+  #loading.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  #loading .logo-text {
+    font-size: 26px;
+    font-weight: 700;
+    color: #e0e6ec;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+  #loading .logo-sub {
+    font-size: 13px;
+    color: #6b7d8e;
+    letter-spacing: 4px;
+    margin-bottom: 28px;
+  }
+  #loading .spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid rgba(255,255,255,0.10);
+    border-top-color: #5a8ab5;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ===== App Shell ===== */
+  #app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  #app.ready {
+    opacity: 1;
+  }
+
+  /* ===== Header Bar ===== */
+  #toolbar {
+    height: 75px;
+    flex-shrink: 0;
+    background: #1e2730;
+    border-bottom: 2px solid #2a3744;
+    overflow: hidden;
+  }
+  #toolbar iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+  }
+
+  /* ===== Body Area ===== */
+  #body-area {
+    flex: 1;
+    display: flex;
+    min-height: 0;
+  }
+  #body-area iframe {
+    height: 100%;
+    border: none;
+    display: block;
+    background: #fff;
+  }
+
+  /* ===== Sidebar ===== */
+  #sidebar-wrap {
+    width: 242px;
+    flex-shrink: 0;
+    position: relative;
+    background: #e8edf1;
+    border-right: 2px solid #2a3744;
+  }
+  #sidebar-wrap iframe {
+    width: 100%;
+  }
+  #sidebar-wrap .handle {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    cursor: col-resize;
+    z-index: 10;
+    background: transparent;
+    transition: background 0.2s;
+  }
+  #sidebar-wrap .handle:hover,
+  #sidebar-wrap .handle.active {
+    background: #5a8ab5;
+  }
+  #sidebar-wrap .toggle-btn {
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 14px;
+    height: 48px;
+    background: #2a3744;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    z-index: 11;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8ea4b8;
+    font-size: 10px;
+    transition: background 0.2s, color 0.2s;
+  }
+  #sidebar-wrap .toggle-btn:hover {
+    background: #3a4a5a;
+    color: #e0e6ec;
+  }
+  #sidebar-wrap.collapsed {
+    width: 0;
+    border-right: none;
+  }
+  #sidebar-wrap.collapsed .handle {
+    display: none;
+  }
+  #sidebar-wrap.collapsed .toggle-btn {
+    border-radius: 0 4px 4px 0;
+  }
+
+  /* ===== Main Content ===== */
+  #main-wrap {
+    flex: 1;
+    min-width: 0;
+  }
+  #main-wrap iframe {
+    width: 100%;
+  }
+
+  /* ===== Status Bar ===== */
+  #statusbar {
+    height: 20px;
+    flex-shrink: 0;
+    background: #1e2730;
+    border-top: 1px solid #2a3744;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    font-size: 10px;
+    color: #5a6e80;
+    gap: 16px;
+  }
+  #statusbar span {
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loading">
+  <div class="logo-text">SUBARU FORESTER</div>
+  <div class="logo-sub">维修手册 · 2011</div>
+  <div class="spinner"></div>
+</div>
+
+<!-- App Shell -->
+<div id="app">
+  <div id="toolbar">
+    <iframe name="headFrame"
+            src="contents/head.html"
+            id="headFrame"
+            title="导航栏">
+    </iframe>
+  </div>
+
+  <div id="body-area">
+    <div id="sidebar-wrap">
+      <iframe name="menuFrame"
+              src="contents/treedummy.html"
+              id="menuFrame"
+              title="目录树">
+      </iframe>
+      <div class="handle" id="resizeHandle" title="拖拽调整宽度"></div>
+      <button class="toggle-btn" id="sidebarToggle" title="收起/展开目录">&#9664;</button>
+    </div>
+
+    <div id="main-wrap">
+      <iframe name="mainFrame"
+              src="contents/data/top0/top0000000.html"
+              id="mainFrame"
+              title="内容区域">
+      </iframe>
+    </div>
+  </div>
+
+  <div id="statusbar">
+    <span>G8160GC</span>
+    <span>FORESTER 2011</span>
+    <span id="pageInfo"></span>
+  </div>
+</div>
+
+<script>
+(function() {
+  var loading = document.getElementById('loading');
+  var app = document.getElementById('app');
+  var sidebar = document.getElementById('sidebar-wrap');
+  var toggleBtn = document.getElementById('sidebarToggle');
+  var resizeHandle = document.getElementById('resizeHandle');
+  var mainFrame = document.getElementById('mainFrame');
+  var menuFrame = document.getElementById('menuFrame');
+  var headFrame = document.getElementById('headFrame');
+  var pageInfo = document.getElementById('pageInfo');
+
+  // ===== Detect file:// (cross-origin iframes won't work) =====
+  if (window.location.protocol === 'file:') {
+    loading.innerHTML = '<div class="logo-text" style="color:#e88060">需要 HTTP 服务器</div>'
+      + '<div class="logo-sub" style="color:#8a7060;letter-spacing:1px;text-align:center;line-height:1.8">'
+      + 'file:// 协议下浏览器禁止不同 frame 间 JS 调用，<br>'
+      + '导致所有导航/按钮/下拉菜单全部失效。<br><br>'
+      + '请在项目根目录运行以下命令：<br>'
+      + '<code style="background:#2a3038;padding:4px 16px;border-radius:4px;color:#b0c0d0;font-size:14px">python -m http.server 8080</code><br><br>'
+      + '然后访问 <code style="background:#2a3038;padding:4px 16px;border-radius:4px;color:#b0c0d0;font-size:14px">http://localhost:8080</code>'
+      + '</div>';
+    loading.classList.remove('hidden');
+    app.style.display = 'none';
+    throw new Error('file:// not supported — serve via HTTP');
+  }
+
+  // ----- Compatibility proxy for bodyFrame -----
+  // Old JS (head.html, pagefunc.js) references parent.bodyFrame and
+  // top.bodyFrame. This proxy bridges the flat layout to the old hierarchy:
+  //   bodyFrame.menuFrame  -> sidebar iframe
+  //   bodyFrame.document.location.href = x  -> navigate mainFrame
+  // Paths are resolved relative to contents/ since the old body.html
+  // lived there and all goBodyChg() calls use contents/-relative paths.
+  var contentsBase = new URL('contents/', window.location.href).href;
+  var bodyFrameProxy = {
+    get menuFrame() { return menuFrame.contentWindow; },
+    get mainFrame() { return mainFrame.contentWindow; },
+    document: (function() {
+      var fakeDoc = {};
+      Object.defineProperty(fakeDoc, 'location', {
+        get: function() {
+          var win = mainFrame.contentWindow;
+          return {
+            get href()  { return win.location.href; },
+            set href(v) { win.location.href = new URL(v, contentsBase).href; }
+          };
+        }
+      });
+      return fakeDoc;
+    })()
+  };
+  window.bodyFrame = bodyFrameProxy;
+
+  // ----- iframe load tracking -----
+  var pending = 2; // menuFrame + mainFrame
+  function onFrameLoad() {
+    pending--;
+    if (pending <= 0) {
+      setTimeout(function() {
+        loading.classList.add('hidden');
+        app.classList.add('ready');
+      }, 200);
+    }
+  }
+  menuFrame.addEventListener('load', onFrameLoad, { once: true });
+  mainFrame.addEventListener('load', onFrameLoad, { once: true });
+
+  // Fallback: hide loading after timeout
+  setTimeout(function() {
+    if (!loading.classList.contains('hidden')) {
+      loading.classList.add('hidden');
+      app.classList.add('ready');
+    }
+  }, 5000);
+
+  // ----- Sidebar toggle -----
+  var sidebarVisible = true;
+  var lastWidth = 242;
+
+  toggleBtn.addEventListener('click', function() {
+    if (sidebarVisible) {
+      lastWidth = sidebar.offsetWidth;
+      sidebar.classList.add('collapsed');
+      toggleBtn.innerHTML = '&#9654;';
+    } else {
+      sidebar.classList.remove('collapsed');
+      sidebar.style.width = (lastWidth || 242) + 'px';
+      toggleBtn.innerHTML = '&#9664;';
+    }
+    sidebarVisible = !sidebarVisible;
+  });
+
+  // ----- Resize sidebar -----
+  var isResizing = false;
+  var startX, startWidth;
+
+  resizeHandle.addEventListener('mousedown', function(e) {
+    if (sidebar.classList.contains('collapsed')) return;
+    isResizing = true;
+    startX = e.clientX;
+    startWidth = sidebar.offsetWidth;
+    resizeHandle.classList.add('active');
+    document.body.style.cursor = 'col-resize';
+    document.body.style.userSelect = 'none';
+    e.preventDefault();
+  });
+
+  document.addEventListener('mousemove', function(e) {
+    if (!isResizing) return;
+    var delta = e.clientX - startX;
+    var newWidth = Math.max(180, Math.min(500, startWidth + delta));
+    sidebar.style.width = newWidth + 'px';
+  });
+
+  document.addEventListener('mouseup', function() {
+    if (!isResizing) return;
+    isResizing = false;
+    resizeHandle.classList.remove('active');
+    document.body.style.cursor = '';
+    document.body.style.userSelect = '';
+    if (sidebar.offsetWidth > 0) lastWidth = sidebar.offsetWidth;
+  });
+
+  // ----- Keyboard shortcuts -----
+  document.addEventListener('keydown', function(e) {
+    // Ctrl+B or Ctrl+[  — toggle sidebar
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'b' || e.key === 'B')) {
+      e.preventDefault();
+      toggleBtn.click();
+    }
+  });
+
+  // ----- Track current page in status bar -----
+  setInterval(function() {
+    try {
+      var loc = mainFrame.contentDocument.location.href;
+      var name = loc.split('/').pop().replace('.html', '');
+      if (name !== pageInfo.textContent) {
+        pageInfo.textContent = name;
+      }
+    } catch(e) {
+      // cross-origin, ignore
+    }
+  }, 1000);
+})();
+</script>
+
+</body>
+</html>
